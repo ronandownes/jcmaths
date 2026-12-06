@@ -185,7 +185,17 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 .venn-input-0{left:7%}.venn-input-1{left:36%}.venn-input-2{left:65%}
 .practice-venn .venn-input input{width:min(3.2rem,100%);height:2.2rem;text-align:center;margin:0;padding:0 .25em;background:#fff;color:#15232e}
 .venn-neither{position:absolute;right:.45em;bottom:.22em;font-size:.8rem}
-</style></head>
+
+#potato-workbench{max-width:37rem}
+#successor-add{width:100%;border-radius:.5rem;border:1px solid #759496;background:#f6faf8}
+#successor-potatoes{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:.22rem;min-height:8rem;padding:.65rem}
+#successor-potatoes span{display:inline-block;width:clamp(2rem,7vw,3.05rem);transform:rotate(var(--turn))}
+#successor-count{font-family:Georgia,serif;font-size:clamp(1.45rem,4vw,2.1rem);color:#164d43}
+#potato-message{min-height:2.4em;font-size:.92em}#potato-take:disabled{opacity:.52}#potato-quiz{margin:1rem 0}#potato-workbench button{touch-action:manipulation}
+
+html.potato-only main{padding:.75rem;max-width:38rem;min-height:0}html.potato-only .book-header,html.potato-only footer,html.potato-only #screen,html.potato-only #counting>:not(#successor),html.potato-only #successor>:not(#successor-title):not(#potato-workbench):not(#potato-quiz){display:none!important}
+html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #successor-title{font-size:1.55rem}
+</style><script>if(new URLSearchParams(location.search).get('activity')==='potatoes'){document.documentElement.classList.add('potato-only');if(!location.hash)location.replace('#successor');}</script></head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="count-strawberry" viewBox="0 0 84 70">
  <g stroke="#151515" stroke-linecap="round" stroke-linejoin="round">
@@ -203,7 +213,7 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 <p class="book-author"><span>By</span> Ronan J. Downes</p>
 <p class="cover-links"><a href="#preface">Open the book →</a><a href="#contents">Contents</a></p>
 </div>
-<div class="book-toolbar" id="book-toolbar"><a href="#contents">← Contents</a><details class="menu" id="menu"><summary aria-label="Contents menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><nav aria-label="Book navigation"><a href="#cover">Title page</a><a href="#preface">Preface</a><a href="#contents">Contents</a><a href="#counting">1 · Units, successors and natural numbers</a><a href="#algebra-first">Algebra</a><a href="#simultaneous-equations">Simultaneous equations</a><a href="#descriptive-statistics">Descriptive Statistics</a><a href="#outcome-reference">Learning outcomes</a><a href="#unifying">Unifying strand</a><a href="#number">Number</a><a href="#geometry">Geometry and trigonometry</a><a href="#algebra">Algebra and functions</a><a href="#statistics">Statistics and probability</a></nav></details></div>
+<div class="book-toolbar" id="book-toolbar"><a href="#contents">← Contents</a><details class="menu" id="menu"><summary aria-label="Contents menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><nav aria-label="Book navigation"><a href="#cover">Title page</a><a href="#preface">Preface</a><a href="#contents">Contents</a><a href="#counting">1 · Units, successors and natural numbers</a><a href="#algebra-first">Algebra</a><a href="#simultaneous-equations">Simultaneous equations</a><a href="#solving-quadratic-equations">Solving quadratic equations</a><a href="#descriptive-statistics">Descriptive Statistics</a><a href="#outcome-reference">Learning outcomes</a><a href="#unifying">Unifying strand</a><a href="#number">Number</a><a href="#geometry">Geometry and trigonometry</a><a href="#algebra">Algebra and functions</a><a href="#statistics">Statistics and probability</a></nav></details></div>
 </header>
 <section class="opening book-preface" id="preface" aria-labelledby="preface-title">
 <h2 id="preface-title">Preface</h2>
@@ -220,6 +230,7 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 <li><a href="#counting"><span class="chapter-number">1</span><strong>Units, successors and natural numbers</strong><small>Start with one, then skip-count to discover multiples and factors.</small></a></li>
 <li><a href="#algebra-first"><span class="chapter-number">2</span><strong>Algebra</strong><small>Start with equality and unknowns.</small></a></li>
 <li><a href="#simultaneous-equations"><span class="chapter-number">2a</span><strong>Simultaneous equations</strong><small>Work out two prices from two clues.</small></a></li>
+<li><a href="#solving-quadratic-equations"><span class="chapter-number">2b</span><strong>Solving quadratic equations</strong><small>Find the roots and sketch the curve.</small></a></li>
 <li><a href="#descriptive-statistics"><span class="chapter-number">3</span><strong>Descriptive Statistics</strong><small>Read real rainfall charts and compare places.</small></a></li>
 <li><a href="#question-gallery"><span class="chapter-number">↗</span><strong>Question gallery</strong><small>Find practice by topic and subtopic.</small></a></li>
 <li><a href="#outcome-reference"><span class="chapter-number">↗</span><strong>Learning outcomes</strong><small>Junior Cycle reference.</small></a></li>
@@ -228,22 +239,29 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 <section class="opening" id="counting" aria-labelledby="counting-title">
 <p class="code">Chapter 1</p>
 <h2 id="counting-title">Units, successors and natural numbers</h2>
-<p class="count-intention"><strong>Learning intention:</strong> Start with one unit and explain how adding one gives the next counting number.</p>
-<p><strong>You learned to count before you learned to write numbers.</strong> Let’s start with the counting and see why we need a way to write it down.</p>
+<p class="count-intention"><strong>Learning intention</strong> Count a collection one unit at a time, forwards and backwards.</p>
+<p><strong>Counting begins with things.</strong> Imagine a potato on the kitchen table. Counting tells us how many things we have. Today our unit is <em>one potato</em>. A large potato counts as one. A small potato counts as one too.</p>
 <section id="successor" aria-labelledby="successor-title">
 <h3 id="successor-title">One potato</h3>
-<p>Tap the box to place your first potato. Every tap adds exactly one potato.</p>
-<div class="successor-demo">
-<p id="successor-count" aria-live="polite">Tap to place the first potato.</p>
+<p>Say the words before writing any numerals. Tap the table to put down a potato. Watch the word above it change each time.</p>
+<div class="successor-demo" id="potato-workbench">
+<p id="successor-count" aria-live="polite" aria-atomic="true">Ready for the first potato?</p>
 <button type="button" class="potato-field" id="successor-add" aria-label="Add one potato">
 <span id="successor-potatoes" class="potato-pile" aria-hidden="true"></span>
-<span id="potato-instruction" class="potato-instruction">Tap anywhere in the picture to place one.</span>
+<span id="potato-instruction" class="potato-instruction">Tap to put one potato on the table.</span>
 </button>
-<button type="button" class="count-again" id="successor-reset">Start again</button>
-<div class="successor-tally-row"><span>Tally</span><span id="successor-tally" class="count-tally" role="img"></span></div>
-<p id="potato-next" hidden><a href="#tallying">We’ve reached nine. Keep going with tally marks →</a></p>
+<div class="successor-actions"><button type="button" class="count-again" id="potato-take" disabled>Take one away</button><button type="button" class="count-again" id="potato-movie" aria-pressed="false">Play the counting film</button></div>
+<p id="potato-message" role="status">Say “one” as you place your first unit.</p>
 </div>
-<p class="fr-note"><a href="https://etc.usf.edu/lit2go/66/counting-and-math-rhymes/4808/one-potato-two-potato/">Listen to the traditional “One Potato, Two Potato” counting rhyme</a>.</p>
+<p>“One potato, two potatoes, three potatoes, four. Five potatoes, six potatoes, seven potatoes, more.” What comes after seven? Eight potatoes. Nine potatoes. Ten potatoes. Keep the rhythm going through twelve, fifteen and twenty.</p>
+<p>When you add one, the next counting word names the <strong>successor</strong>. Think of the person who comes next in line to the throne. With counting numbers, there is exactly one step between a number and its successor.</p>
+<h4>We’ve changed our minds about dinner</h4>
+<p>We’ll cook another day. Take the potatoes away one by one. Say the words as you go: twenty, nineteen, eighteen, seventeen… Each step takes you to the <strong>predecessor</strong>, one less than where you started.</p>
+<p><strong>Stop at one.</strong> Leave that last potato on the table. One is our unit. We can make every other counting number by adding one again. In the counting numbers used in this book, one has no predecessor.</p>
+<p class="math" aria-label="The natural numbers are one, two, three, and so on">ℕ = {1, 2, 3, …}</p>
+<details class="check"><summary>When counting in fives, what follows twenty?</summary><p>In the natural numbers, the successor of twenty is twenty-one. In the sequence five, ten, fifteen, twenty, … the next <strong>multiple of five</strong> is twenty-five.</p></details>
+<form id="potato-quiz" class="unit-assess"><fieldset><legend id="potato-quiz-question">Quick check</legend><div id="potato-quiz-options"></div><button type="submit" class="count-again">Check my answer</button> <button type="button" class="count-again" id="potato-quiz-next" hidden>Next question</button><p class="unit-feedback" role="status" id="potato-quiz-feedback"></p></fieldset></form>
+<details class="check" id="potato-more"><summary>More on successors and predecessors</summary>
 <details class="check" id="successor-diagram"><summary>Successor</summary><div class="frayer-grid">
 <div><strong>In plain English</strong><p>The one that comes next when you count.</p></div>
 <div><strong>How to get it</strong><p>Add one. Don’t double what you have.</p></div>
@@ -262,6 +280,7 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 <label class="unit-option"><input type="checkbox" name="answer" value="c"> <span>Three is the successor of two.</span></label>
 <label class="unit-option"><input type="checkbox" name="answer" value="d"> <span>Nine is the successor of ten.</span></label>
 <button type="submit" class="count-again">Check my answers</button><p class="unit-feedback" role="status" aria-live="polite"></p></fieldset></form>
+</details>
 <p>In this chapter our natural numbers start at one: one, two, three, and so on. The amounts are the numbers. The digits, dots and tally marks are different ways to show them.</p>
 <section class="chapter-passage" id="tallying" aria-labelledby="tallying-title"><h4 id="tallying-title">Tallying: one mark for one thing</h4>
 <p>Keep making the same <strong>vertical mark</strong>. When you reach the fifth, draw a <strong>rising diagonal stroke</strong> across the first four. Now five stands out and you can start a new group.</p>
@@ -388,6 +407,31 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 <details class="check"><summary>Hint</summary><p>Write the swap as three adult tickets minus two student tickets. How can you make a positive two in front of the student price in the other equation?</p></details>
 <details class="check"><summary>Check your answer</summary><p>Double the first equation to get 2<var>a</var> + 2<var>s</var> = 24. Add 3<var>a</var> − 2<var>s</var> = 16 to get 5<var>a</var> = 40. An adult ticket is €8 and a student ticket is €4. Check: 3 × €8 − 2 × €4 = €16.</p></details>
 </section>
+<section class="opening" id="solving-quadratic-equations" aria-labelledby="quadratic-section-title">
+<p class="lesson-kicker">First Steps in Maths · Algebra</p>
+<h2 id="quadratic-section-title">Solving quadratic equations</h2>
+<p>Imagine the curve <span class="math"><i>y</i> = 2<i>x</i>² + 7<i>x</i> + 5</span> has rubbed off the board. The horizontal line <span class="math"><i>y</i> = 0</span> is still there. Where would you put the two crossing points before drawing the curve?</p>
+<h3>Understand the problem</h3>
+<p>Every point on the <i>x</i>-axis has height zero. A crossing point has coordinates <span class="math">(<i>x</i>, 0)</span>. We need the values of <i>x</i> that make <span class="math">2<i>x</i>² + 7<i>x</i> + 5 = 0</span>. These values are the <strong>roots</strong>.</p>
+<h3>Make a plan</h3>
+<p>Write the left-hand side as a product. Try <span class="math">(2<i>x</i> + 5)(<i>x</i> + 1)</span>. The first terms give 2<i>x</i>², the constants give 5 and the two middle terms give 2<i>x</i> + 5<i>x</i> = 7<i>x</i>. So our equation is</p>
+<p class="working math book-eq">(2<i>x</i> + 5)(<i>x</i> + 1) = 0.</p>
+<aside class="definition-unit"><strong>The zero-product rule</strong><p>If two real numbers multiply to zero, at least one of them must be zero. In symbols, <i>AB</i> = 0 exactly when <i>A</i> = 0 or <i>B</i> = 0 (or both).</p></aside>
+<h3>Carry out the plan</h3>
+<p>Either bracket can make the product zero. Solve each small equation.</p>
+<p class="working math book-eq">2<i>x</i> + 5 = 0 &nbsp;⇒&nbsp; 2<i>x</i> = −5 &nbsp;⇒&nbsp; <i>x</i> = <math><mfrac><mn>−5</mn><mn>2</mn></mfrac></math><br><i>x</i> + 1 = 0 &nbsp;⇒&nbsp; <i>x</i> = −1</p>
+<p><strong>Transpose the constant, then divide by the coefficient of <i>x</i>.</strong> In the first bracket, subtract 5 from both sides, then divide both sides by 2. In general, <span class="math"><i>ax</i> + <i>b</i> = 0</span> gives <span class="math"><i>x</i> = <math><mfrac><mrow><mo>−</mo><mi>b</mi></mrow><mi>a</mi></mfrac></math></span> for <i>a</i> ≠ 0.</p>
+<p>Both roots are negative. Draw the <i>y</i>-axis towards the right of the page to leave room on the left. Mark −5/2 halfway between −3 and −2, then mark −1. When <i>x</i> = 0, the original expression gives <i>y</i> = 5. Mark (0, 5). The positive coefficient of <i>x</i>² tells us the parabola opens upwards.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" class="quad-graph" style="display:block;width:100%;height:auto;max-width:570px" viewBox="0 0 560 315" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="book-quadratic-title book-quadratic-desc"><title id="book-quadratic-title">Graph of y = 2x² + 7x + 5</title><desc id="book-quadratic-desc">The roots are −5/2 and −1. The y-intercept is (0, 5). The parabola opens upwards.</desc><defs><clipPath id="book-quadratic-clip"><rect x="19" y="21" width="522" height="270"/></clipPath></defs><rect width="560" height="315" fill="white"/><line x1="19" y1="21" x2="19" y2="291" stroke="#d9e3e7" stroke-width="1" /><line x1="56.29" y1="21" x2="56.29" y2="291" stroke="#eef2f4" stroke-width="0.8" /><line x1="93.57" y1="21" x2="93.57" y2="291" stroke="#d9e3e7" stroke-width="1" /><line x1="130.86" y1="21" x2="130.86" y2="291" stroke="#eef2f4" stroke-width="0.8" /><line x1="168.14" y1="21" x2="168.14" y2="291" stroke="#d9e3e7" stroke-width="1" /><line x1="205.43" y1="21" x2="205.43" y2="291" stroke="#eef2f4" stroke-width="0.8" /><line x1="242.71" y1="21" x2="242.71" y2="291" stroke="#d9e3e7" stroke-width="1" /><line x1="280" y1="21" x2="280" y2="291" stroke="#eef2f4" stroke-width="0.8" /><line x1="317.29" y1="21" x2="317.29" y2="291" stroke="#d9e3e7" stroke-width="1" /><line x1="354.57" y1="21" x2="354.57" y2="291" stroke="#eef2f4" stroke-width="0.8" /><line x1="391.86" y1="21" x2="391.86" y2="291" stroke="#d9e3e7" stroke-width="1" /><line x1="429.14" y1="21" x2="429.14" y2="291" stroke="#eef2f4" stroke-width="0.8" /><line x1="466.43" y1="21" x2="466.43" y2="291" stroke="#d9e3e7" stroke-width="1" /><line x1="503.71" y1="21" x2="503.71" y2="291" stroke="#eef2f4" stroke-width="0.8" /><line x1="541" y1="21" x2="541" y2="291" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="291" x2="541" y2="291" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="264" x2="541" y2="264" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="237" x2="541" y2="237" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="210" x2="541" y2="210" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="183" x2="541" y2="183" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="156" x2="541" y2="156" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="129" x2="541" y2="129" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="102" x2="541" y2="102" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="75" x2="541" y2="75" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="48" x2="541" y2="48" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="21" x2="541" y2="21" stroke="#d9e3e7" stroke-width="1" /><line x1="19" y1="210" x2="541" y2="210" stroke="#51616c" stroke-width="1.6" /><line x1="391.86" y1="291" x2="391.86" y2="21" stroke="#51616c" stroke-width="1.6" /><path d="M535 206.6l5.5 3.4 -5.5 3.4 M388.46 27l3.4 -5.5 3.4 5.5" fill="none" stroke="#51616c" stroke-width="1.7"/><path d="M 19 -330 Q 280 898.5 541 -519" fill="none" stroke="#2456ae" stroke-width="3.4" clip-path="url(#book-quadratic-clip)"/><line x1="93.57" y1="207" x2="93.57" y2="213" stroke="#51616c" stroke-width="1.1" /><text x="93.57" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">−4</text><line x1="168.14" y1="207" x2="168.14" y2="213" stroke="#51616c" stroke-width="1.1" /><text x="168.14" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">−3</text><line x1="242.71" y1="207" x2="242.71" y2="213" stroke="#51616c" stroke-width="1.1" /><text x="242.71" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">−2</text><line x1="317.29" y1="207" x2="317.29" y2="213" stroke="#51616c" stroke-width="1.1" /><line x1="391.86" y1="207" x2="391.86" y2="213" stroke="#51616c" stroke-width="1.1" /><line x1="466.43" y1="207" x2="466.43" y2="213" stroke="#51616c" stroke-width="1.1" /><text x="466.43" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">1</text><line x1="388.86" y1="264" x2="394.86" y2="264" stroke="#51616c" stroke-width="1.1" /><text x="399.86" y="268" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">−2</text><line x1="388.86" y1="237" x2="394.86" y2="237" stroke="#51616c" stroke-width="1.1" /><text x="399.86" y="241" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">−1</text><line x1="388.86" y1="183" x2="394.86" y2="183" stroke="#51616c" stroke-width="1.1" /><text x="399.86" y="187" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">1</text><line x1="388.86" y1="156" x2="394.86" y2="156" stroke="#51616c" stroke-width="1.1" /><text x="399.86" y="160" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">2</text><line x1="388.86" y1="129" x2="394.86" y2="129" stroke="#51616c" stroke-width="1.1" /><text x="399.86" y="133" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">3</text><line x1="388.86" y1="102" x2="394.86" y2="102" stroke="#51616c" stroke-width="1.1" /><text x="399.86" y="106" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">4</text><line x1="388.86" y1="75" x2="394.86" y2="75" stroke="#51616c" stroke-width="1.1" /><line x1="388.86" y1="48" x2="394.86" y2="48" stroke="#51616c" stroke-width="1.1" /><text x="399.86" y="52" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">6</text><text x="398.86" y="227" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">0</text><text x="539" y="201" text-anchor="end" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">x</text><text x="399.86" y="23" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">y</text><circle cx="205.43" cy="210" r="5" fill="#2456ae" stroke="white" stroke-width="1.6"/><text x="205.43" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#133e87" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">−5/2</text><circle cx="317.29" cy="210" r="5" fill="#2456ae" stroke="white" stroke-width="1.6"/><text x="317.29" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#133e87" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">−1</text><path d="M391.86 69l6 6 -6 6 -6 -6z" fill="#15715e" stroke="white" stroke-width="1.3"/><text x="401.86" y="68" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#095845" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">(0, 5)</text><rect x="239.21" y="233.5" width="7" height="7" fill="#384856" stroke="white" stroke-width="1"/><text x="242.71" y="261" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#384856" stroke="white" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">(−2, −1)</text></svg><figcaption>The two marked circles have height zero. The diamond is the <i>y</i>-intercept. The small square checks the curve between the roots.</figcaption></figure>
+<h3>Look back</h3>
+<p>At <i>x</i> = −5/2 the first bracket is zero. At <i>x</i> = −1 the second bracket is zero. At <i>x</i> = −2 the brackets are 1 and −1, so the curve passes through (−2, −1). Does your sketch dip below the axis there?</p>
+<p>For two positive roots, leave more paper to the right of zero. For roots of opposite signs, leave room on both sides. The <i>y</i>-axis always represents <i>x</i> = 0.</p>
+<h3>Try it on your own</h3>
+<p>Solve <span class="math">2<i>x</i>² + 5<i>x</i> + 2 = 0</span>. Sketch its graph and label all three intercepts. Where will you put the vertical axis on your paper?</p>
+<details class="check"><summary>Check your sketch</summary><p>(2<i>x</i> + 1)(<i>x</i> + 2) = 0, so <i>x</i> = −1/2 or <i>x</i> = −2. The intercepts are (−2, 0), (−1/2, 0) and (0, 2). Both roots lie to the left of zero.</p></details>
+<details class="check"><summary>Which quadratic has roots −5 and −1/2 and a <i>y</i>-intercept of 5?</summary><p>The factors are (<i>x</i> + 5) and (2<i>x</i> + 1). Expanding gives <span class="math">2<i>x</i>² + 11<i>x</i> + 5</span>. Compare the middle term with the opening example.</p></details>
+<p><a href="https://ronandownes.github.io/apps/algebra/solving-quadratic-equations/">Open the worked example and practice graphs</a></p>
+</section>
 <section class="opening" id="question-gallery" aria-labelledby="gallery-title">
 <p class="lesson-kicker">Practice · Choose a topic</p><h2 id="gallery-title">Question gallery</h2>
 <p>Open one question at a time. These are original Higher Level practice questions, not copies of State exam papers.</p>
@@ -463,7 +507,7 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 <div class="strand-grid"><section class="strand" id="algebra" aria-labelledby="algebra-title"><h3 id="algebra-title">Algebra and functions</h3><p class="note">Patterns, expressions and relationships</p><ul class="outcomes"><li id="af-1"><details><summary><span class="code">AF.1</span><span class="label">Patterns and relationships</span></summary><div class="outcome-body"><p>Use tables, graphs, words or algebra to describe a pattern and distinguish types of change.</p></div></details></li>
 <li id="af-2"><details><summary><span class="code">AF.2</span><span class="label">Variables and expressions</span></summary><div class="outcome-body"><p>Let letters stand for numbers, substitute values and use equality to make sense of equations.</p><p><a href="#algebra-first">Open the first algebra lesson</a>.</p></div></details></li>
 <li id="af-3"><details><summary><span class="code">AF.3</span><span class="label">Operate on expressions</span></summary><div class="outcome-body"><p>Simplify, expand, divide or factorise the forms specified for the course.</p><p><a href="#scale-an-equation">Practise scaling expressions and equations</a>.</p></div></details></li>
-<li id="af-4"><details><summary><span class="code">AF.4</span><span class="label">Solve equations and inequalities</span></summary><div class="outcome-body"><p>Use algebra, graphs and other strategies to solve the specified linear, quadratic and simultaneous equations and linear inequalities.</p></div></details></li>
+<li id="af-4"><details><summary><span class="code">AF.4</span><span class="label">Solve equations and inequalities</span></summary><div class="outcome-body"><p>Use algebra, graphs and other strategies to solve the specified linear, quadratic and simultaneous equations and linear inequalities.</p><p><a href="#solving-quadratic-equations">Solving quadratic equations</a></p></div></details></li>
 <li id="af-5"><details><summary><span class="code">AF.5</span><span class="label">Build a quadratic from its roots</span></summary><div class="outcome-body"><p>Construct a quadratic equation when its integer roots are given.</p></div></details></li>
 <li id="af-6"><details><summary><span class="code">AF.6</span><span class="label">Change the subject</span></summary><div class="outcome-body"><p>Rearrange a formula so the required variable is on its own.</p></div></details></li>
 <li id="af-7"><details><summary><span class="code">AF.7</span><span class="label">Functions and graphs</span></summary><div class="outcome-body"><p>Interpret functions in different forms. Use graphs to estimate solutions and explain what the shape tells you.</p></div></details></li></ul></section>
@@ -522,7 +566,7 @@ function tallyGroups(n){return [Math.min(5,n),Math.max(0,n-5)].filter(Boolean);}
 const menu=document.getElementById('menu');
 menu.querySelector('nav').addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false;});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus();}});
-const bookViews=['preface','counting','algebra-first','simultaneous-equations','question-gallery','descriptive-statistics','outcome-reference'].map(id=>document.getElementById(id));
+const bookViews=['preface','counting','algebra-first','simultaneous-equations','solving-quadratic-equations','question-gallery','descriptive-statistics','outcome-reference'].map(id=>document.getElementById(id));
 const routingHome=document.getElementById('book-home'),routingCover=document.getElementById('book-cover'),routingToolbar=document.getElementById('book-toolbar');
 function openAnchor(){
  const fragment=location.hash.slice(1);
@@ -540,28 +584,69 @@ function openAnchor(){
 }
 window.addEventListener('hashchange',openAnchor);openAnchor();
 (() => {
- const add=document.getElementById('successor-add'), reset=document.getElementById('successor-reset');
+ const add=document.getElementById('successor-add'), take=document.getElementById('potato-take');
  const pile=document.getElementById('successor-potatoes'), count=document.getElementById('successor-count');
- const instruction=document.getElementById('potato-instruction'), tally=document.getElementById('successor-tally');
- const potatoNext=document.getElementById('potato-next');
- const words=['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine'];
- const points=[[2,1,-11],[1,2,12],[2,3,-8],[3,2,8],[1,1,-12],[3,3,7],[2,2,0],[1,3,11],[3,1,-8]];
- const icon='<svg viewBox="0 0 44 31" focusable="false"><path d="M42 12c-1-8-10-12-19-11C15 2 4 4 2 12c-2 7 3 14 12 17 10 4 20 1 25-6 3-3 4-8 3-11Z" fill="#b88045" stroke="#694625" stroke-width="1.25"/><path d="M13 8h1m13 7h1m-9 5h1m13 2h1m-12-12h1m-13 6h1" stroke="#76502e" stroke-linecap="round" stroke-width="1.8"/></svg>';
- let units=0;
- function show(previous){
-  pile.innerHTML=points.slice(0,units).map(([row,col,r])=>'<span style="--row:'+row+';--col:'+col+';--turn:'+r+'deg">'+icon+'</span>').join('');
-  count.classList.toggle('first-potato-unit',units===1);
-  count.textContent=units===0?'Tap to place the first potato.':units===1?'One potato. This is our unit.':words[units]+' potatoes.'+(previous?' '+previous+' + 1 = '+units+'.':'');
-  let groups='';
-  for(let left=units;left>0;left-=5){const n=Math.min(left,5);groups+='<span class="tally-group" aria-hidden="true">'+'<i></i>'.repeat(Math.min(n,4))+(n===5?'<i class="tally-fifth"></i>':'')+'</span>';}
-  tally.innerHTML=groups;tally.setAttribute('aria-label',units+' tally marks');
-  potatoNext.hidden=units<9;
-  if(units===9){add.setAttribute('aria-disabled','true');instruction.textContent='This picture stops at nine. Counting doesn’t.';}
-  else{add.removeAttribute('aria-disabled');instruction.textContent=units===0?'Tap anywhere in the picture to place one.':'Tap anywhere in the picture to add one.';}
+ const instruction=document.getElementById('potato-instruction'), message=document.getElementById('potato-message');
+ const movie=document.getElementById('potato-movie');
+ const small=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'];
+ const tens=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
+ function say(n){
+   if(n<20)return small[n];
+   if(n<100)return tens[Math.floor(n/10)]+(n%10?'‑'+small[n%10]:'');
+   if(n<1000)return small[Math.floor(n/100)]+' hundred'+(n%100?' and '+say(n%100):'');
+   for(const [power,unit] of [[1e15,'quadrillion'],[1e12,'trillion'],[1e9,'billion'],[1e6,'million'],[1000,'thousand']]){
+     if(n>=power){const rest=n%power;return say(Math.floor(n/power))+' '+unit+(rest?(rest<100?' and ':' ')+say(rest):'');}
+   }
  }
- add.addEventListener('click',()=>{if(units<9){const previous=units;units++;show(previous);}});
- reset.addEventListener('click',()=>{units=0;show();add.focus();});
- show();
+ const icon='<svg viewBox="0 0 44 31" focusable="false"><path d="M42 12c-1-8-10-12-19-11C15 2 4 4 2 12c-2 7 3 14 12 17 10 4 20 1 25-6 3-3 4-8 3-11Z" fill="#b88045" stroke="#694625" stroke-width="1.25"/><path d="M13 8h1m13 7h1m-9 5h1m13 2h1m-12-12h1m-13 6h1" stroke="#76502e" stroke-linecap="round" stroke-width="1.8"/></svg>';
+ let units=0, timer=null, direction=1;
+ function addUnit(){
+   const potato=document.createElement('span');potato.innerHTML=icon;potato.style.setProperty('--turn',((units*7)%23-11)+'deg');pile.append(potato);units++;
+ }
+ function removeUnit(){if(units<=1)return;pile.lastElementChild.remove();units--;}
+ function draw(directionTaken){
+   const word=say(units);count.textContent=units===0?'Ready for the first potato?':word[0].toUpperCase()+word.slice(1)+(units===1?' potato. This is our unit.':' potatoes.');
+   instruction.textContent=units?'Tap to add one potato.':'Tap to put one potato on the table.';
+   take.disabled=units<=1;
+   message.textContent=units===0?'Say “one” as you place your first unit.':units===1?'One stays on the table. One has no predecessor in our counting numbers.':directionTaken<0?'One less. You have reached the predecessor.':'One more. You have reached the successor.';
+ }
+ function stopMovie(){clearTimeout(timer);timer=null;movie.textContent='Play the counting film';movie.setAttribute('aria-pressed','false');}
+ function filmTick(){
+   if(direction===1 && units===20){direction=-1;message.textContent='Twenty potatoes. Dinner is off. Take them away one at a time.';timer=setTimeout(filmTick,2100);return;}
+   if(direction===-1 && units===1){stopMovie();draw(-1);return;}
+   if(direction===1)addUnit();else removeUnit();draw(direction);
+   timer=setTimeout(filmTick,850);
+ }
+ add.addEventListener('click',()=>{stopMovie();addUnit();draw(1)});
+ take.addEventListener('click',()=>{stopMovie();removeUnit();draw(-1)});
+ movie.addEventListener('click',()=>{
+   if(timer!==null){stopMovie();message.textContent='Film paused. Tap the table or take one away to carry on.';return;}
+   pile.replaceChildren();units=0;direction=1;movie.textContent='Pause the film';movie.setAttribute('aria-pressed','true');filmTick();
+ });
+ document.addEventListener('visibilitychange',()=>{if(document.hidden && timer!==null)stopMovie()});
+ draw(1);
+ const quizItems=[
+  ['A small potato and a large potato are on the table. How many units?', ['One','Two','Three'],1,'Each potato is one unit, whatever its size.'],
+  ['You add one potato to seven. Which word comes next?', ['Six','Eight','Nine'],1,'Eight is the successor of seven.'],
+  ['You take one potato away from twelve. How many remain?', ['Thirteen','Ten','Eleven'],2,'Eleven is the predecessor of twelve.'],
+  ['Which word follows nineteen when you count forwards?', ['Twenty','Eighteen','Twenty-one'],0,'One more than nineteen is twenty.'],
+  ['Counting backwards from three, what do you say next?', ['One','Two','Four'],1,'Three, two, one. Each step takes away one unit.'],
+  ['You have one potato in our counting activity. What happens when you reach one?', ['Start again at two','Take away the last potato','Leave the unit on the table'],2,'One is the first natural number in this book. It has no predecessor in this set.']
+ ];
+ let quizIndex=0;
+ const quiz=document.getElementById('potato-quiz'), next=document.getElementById('potato-quiz-next'), feedback=document.getElementById('potato-quiz-feedback');
+ function drawQuiz(){
+   const [q,options]=quizItems[quizIndex];document.getElementById('potato-quiz-question').textContent=q;
+   const box=document.getElementById('potato-quiz-options');box.replaceChildren();
+   options.forEach((v,i)=>{const label=document.createElement('label');label.className='unit-option';const radio=document.createElement('input');radio.type='radio';radio.name='potato-choice';radio.value=i;label.append(radio,' '+v);box.append(label)});
+   feedback.textContent='';next.hidden=true;
+ }
+ quiz.addEventListener('submit',e=>{e.preventDefault();const choice=quiz.querySelector(':checked');if(!choice){feedback.textContent='Choose an answer first.';return;}
+   const correct=Number(choice.value)===quizItems[quizIndex][2];feedback.textContent=(correct?'Yes. ':'Try the potatoes and choose again. ')+quizItems[quizIndex][3];
+   next.hidden=!correct;next.textContent=quizIndex===quizItems.length-1?'Start the quiz again':'Next question';
+ });
+ next.addEventListener('click',()=>{quizIndex=(quizIndex+1)%quizItems.length;drawQuiz();quiz.querySelector('input').focus()});
+ drawQuiz();
  const group=document.getElementById('group-ten'), reading=document.getElementById('place-reading');
  let grouped=false;
  group.addEventListener('click',()=>{
