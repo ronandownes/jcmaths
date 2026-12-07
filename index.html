@@ -186,11 +186,11 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 .practice-venn .venn-input input{width:min(3.2rem,100%);height:2.2rem;text-align:center;margin:0;padding:0 .25em;background:#fff;color:#15232e}
 .venn-neither{position:absolute;right:.45em;bottom:.22em;font-size:.8rem}
 
-#potato-workbench{max-width:37rem}
-#successor-add{width:100%;border-radius:.5rem;border:1px solid #759496;background:#f6faf8}
+#potato-workbench{max-width:37rem;background:#fff;border-radius:.5rem}#potato-workbench[data-single-unit="true"]{background:#e5f4e9}#potato-workbench[data-single-unit="true"] #successor-add{background:#e5f4e9;border-color:#176842}#potato-workbench[data-single-unit="true"] #successor-count{color:#176842;font-weight:bold}
+#successor-add{width:100%;border-radius:.5rem;border:1px solid #759496;background:#fff}
 #successor-potatoes{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:.22rem;min-height:8rem;padding:.65rem}
 #successor-potatoes span{display:inline-block;width:clamp(2rem,7vw,3.05rem);transform:rotate(var(--turn))}
-#successor-count{font-family:Georgia,serif;font-size:clamp(1.45rem,4vw,2.1rem);color:#164d43}
+#successor-count{font-family:Georgia,serif;font-size:clamp(1.45rem,4vw,2.1rem);color:var(--ink)}
 #potato-message{min-height:2.4em;font-size:.92em}#potato-take:disabled{opacity:.52}#potato-quiz{margin:1rem 0}#potato-workbench button{touch-action:manipulation}
 
 html.potato-only main{padding:.75rem;max-width:38rem;min-height:0}html.potato-only .book-header,html.potato-only footer,html.potato-only #screen,html.potato-only #counting>:not(#successor),html.potato-only #successor>:not(#successor-title):not(#potato-workbench):not(#potato-quiz){display:none!important}
@@ -258,7 +258,7 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <p>When you add one, the next counting word names the <strong>successor</strong>. Think of the person who comes next in line to the throne. With counting numbers, there is exactly one step between a number and its successor.</p>
 <h4>Counting backwards</h4>
 <p>As we took the potatoes away one by one, we said: twenty, nineteen, eighteen, seventeen, … Each step took us to the <strong>predecessor</strong>, one less than where we started.</p>
-<p><strong>Stop at one.</strong> Leave that last potato on the table. One is our unit. We can make every other counting number by adding one again. In the counting numbers used in this book, one has no predecessor.</p>
+<p><strong>One is the smallest natural number. This is our unit.</strong> Leave that last potato on the table. We can make every other natural number by adding one again and again. In the natural numbers used in this book, one has no predecessor.</p>
 <details class="check"><summary>When counting in fives, what follows twenty?</summary><p>In the natural numbers, the successor of twenty is twenty-one. In the sequence five, ten, fifteen, twenty, … the next <strong>multiple of five</strong> is twenty-five.</p></details>
 <form id="potato-quiz" class="unit-assess"><fieldset><legend id="potato-quiz-question">Quick check</legend><div id="potato-quiz-options"></div><button type="submit" class="count-again">Check my answer</button> <button type="button" class="count-again" id="potato-quiz-next" hidden>Next question</button><p class="unit-feedback" role="status" id="potato-quiz-feedback"></p></fieldset></form>
 <details class="check" id="potato-more"><summary>More on successors and predecessors</summary>
@@ -271,7 +271,7 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <div class="successor-dialogue" aria-label="Worked dialogue">
 <p>“Ten is the successor of eight.” False. Why? Eight plus one is nine. Ten is bigger, but it’s two steps away.</p>
 <p>“Nine is the successor of ten.” False. Why? Nine is one less than ten. It’s the <em>predecessor</em> of ten.</p>
-<p>What about one? One is our unit and first natural number. Its successor is two. It has no predecessor in our natural numbers, because zero is outside this set.</p>
+<p>What about one? One is our unit and the smallest natural number in this book. Its successor is two. It has no predecessor among these natural numbers.</p>
 <p><a href="/apps/number/predecessor-successor/">Open the predecessor and successor app →</a></p>
 </div>
 <form id="successor-check" class="unit-assess false-check" data-unit-question="successor"><fieldset><legend>Select every sentence that is false.</legend>
@@ -586,7 +586,7 @@ function openAnchor(){
 }
 window.addEventListener('hashchange',openAnchor);openAnchor();
 (() => {
- const add=document.getElementById('successor-add');
+ const add=document.getElementById('successor-add'), workbench=document.getElementById('potato-workbench');
  const pile=document.getElementById('successor-potatoes'), count=document.getElementById('successor-count');
  const instruction=document.getElementById('potato-instruction'), message=document.getElementById('potato-message');
  const movie=document.getElementById('potato-movie');
@@ -603,7 +603,7 @@ window.addEventListener('hashchange',openAnchor);openAnchor();
  const icon='<svg viewBox="0 0 44 31" focusable="false"><path d="M42 12c-1-8-10-12-19-11C15 2 4 4 2 12c-2 7 3 14 12 17 10 4 20 1 25-6 3-3 4-8 3-11Z" fill="#b88045" stroke="#694625" stroke-width="1.25"/><path d="M13 8h1m13 7h1m-9 5h1m13 2h1m-12-12h1m-13 6h1" stroke="#76502e" stroke-linecap="round" stroke-width="1.8"/></svg>';
  const LIMIT=20;
  const turningMessage='I did say we could keep going forever, but forever would take far too long! Right now, we’re exploring the idea of number, without worrying about numerals, figures or digits. You learned to talk long before you learned to write. Now take the potatoes away, one at a time.';
- const nothingMessage='Don’t be silly! This is about potatoes, not about nothing. It took humans a long time to get used to the idea of nothing as a number. We’ll come back to that.';
+ const nothingMessage='Don’t be silly! This is about potatoes, not about nothing. It took humans a long time to get used to the idea of nothing as a number. We’ll come back to that. One is the smallest natural number, and this is our unit. It stays on the table.';
  let units=0, timer=null, backwards=false;
  function addUnit(){
    if(units>=LIMIT)return;
@@ -613,10 +613,11 @@ window.addEventListener('hashchange',openAnchor);openAnchor();
  function removeUnit(){if(units<=1)return;pile.lastElementChild.remove();units--;}
  function draw(){
    const word=say(units), atTurn=units===LIMIT, finished=backwards&&units===1;
-   count.textContent=units===0?'Ready for the first potato?':word[0].toUpperCase()+word.slice(1)+(units===1?' potato.':atTurn?' potatoes!':' potatoes.');
+   workbench.setAttribute('data-single-unit',String(units===1));
+   count.textContent=units===0?'Ready for the first potato?':word[0].toUpperCase()+word.slice(1)+(units===1?' potato. This is our unit.':atTurn?' potatoes!':' potatoes.');
    add.setAttribute('aria-label',backwards?'Take away one potato':'Add one potato');
-   instruction.textContent=backwards?'Tap to take one potato away.':units?'Tap to add one potato.':'Tap to put one potato on the table.';
-   message.textContent=atTurn?turningMessage:finished?'One potato. Leave that one on the table.':units===0?'Say “one” as you place your first unit.':'';
+   instruction.textContent=finished?'Our unit stays on the table.':backwards?'Tap to take one potato away.':units?'Tap to add one potato.':'Tap to put one potato on the table.';
+   message.textContent=atTurn?turningMessage:units===1?'One is the smallest natural number.'+(finished?' Leave our unit on the table.':''):units===0?'Say “one” as you place your first unit.':'';
  }
  function stopMovie(){
    clearTimeout(timer);timer=null;
@@ -647,7 +648,7 @@ window.addEventListener('hashchange',openAnchor);openAnchor();
   ['You take one potato away from twelve. How many remain?', ['Thirteen','Ten','Eleven'],2,'Eleven is the predecessor of twelve.'],
   ['Which word follows nineteen when you count forwards?', ['Twenty','Eighteen','Twenty-one'],0,'One more than nineteen is twenty.'],
   ['Counting backwards from three, what do you say next?', ['One','Two','Four'],1,'Three, two, one. Each step takes away one unit.'],
-  ['You have one potato in our counting activity. What happens when you reach one?', ['Start again at two','Take away the last potato','Leave the unit on the table'],2,'One is the first natural number in this book. It has no predecessor in this set.']
+  ['You have one potato in our counting activity. What happens when you reach one?', ['Start again at two','Take away the last potato','Leave the unit on the table'],2,'One is the smallest natural number in this book. This is our unit. It has no predecessor in this set.']
  ];
  let quizIndex=0;
  const quiz=document.getElementById('potato-quiz'), next=document.getElementById('potato-quiz-next'), feedback=document.getElementById('potato-quiz-feedback');
