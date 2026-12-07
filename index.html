@@ -213,7 +213,7 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <p class="book-author"><span>By</span> Ronan J. Downes</p>
 <p class="cover-links"><a href="#preface">Open the book →</a><a href="#contents">Contents</a></p>
 </div>
-<div class="book-toolbar" id="book-toolbar"><a href="#contents">← Contents</a><details class="menu" id="menu"><summary aria-label="Contents menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><nav aria-label="Book navigation"><a href="#cover">Title page</a><a href="#preface">Preface</a><a href="#contents">Contents</a><a href="#counting">1 · Units, successors and natural numbers</a><a href="#algebra-first">Algebra</a><a href="#simultaneous-equations">Simultaneous equations</a><a href="#solving-quadratic-equations">Solving quadratic equations</a><a href="#descriptive-statistics">Descriptive Statistics</a><a href="#outcome-reference">Learning outcomes</a><a href="#unifying">Unifying strand</a><a href="#number">Number</a><a href="#geometry">Geometry and trigonometry</a><a href="#algebra">Algebra and functions</a><a href="#statistics">Statistics and probability</a></nav></details></div>
+<div class="book-toolbar" id="book-toolbar"><a href="#contents">← Contents</a><details class="menu" id="menu"><summary aria-label="Contents menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><nav aria-label="Book navigation"><a href="#cover">Title page</a><a href="#preface">Preface</a><a href="#contents">Contents</a><a href="#counting">1 · Units, successors and natural numbers</a><a href="#algebra-first">Algebra</a><a href="#simultaneous-equations">Simultaneous equations</a><a href="#solving-quadratic-equations">Solving quadratic equations</a><a href="#descriptive-statistics">Descriptive Statistics</a><a href="#first-year-probability">First Year Probability</a><a href="#outcome-reference">Learning outcomes</a><a href="#unifying">Unifying strand</a><a href="#number">Number</a><a href="#geometry">Geometry and trigonometry</a><a href="#algebra">Algebra and functions</a><a href="#statistics">Statistics and probability</a></nav></details></div>
 </header>
 <section class="opening book-preface" id="preface" aria-labelledby="preface-title">
 <h2 id="preface-title">Preface</h2>
@@ -232,6 +232,7 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <li><a href="#simultaneous-equations"><span class="chapter-number">2a</span><strong>Simultaneous equations</strong><small>Work out two prices from two clues.</small></a></li>
 <li><a href="#solving-quadratic-equations"><span class="chapter-number">2b</span><strong>Solving quadratic equations</strong><small>Find the roots and sketch the curve.</small></a></li>
 <li><a href="#descriptive-statistics"><span class="chapter-number">3</span><strong>Descriptive Statistics</strong><small>Read real rainfall charts and compare places.</small></a></li>
+<li><a href="#first-year-probability"><span class="chapter-number">4</span><strong>First Year Probability</strong><small>Draw, tally, then compare what happened with what you expected.</small></a></li>
 <li><a href="#question-gallery"><span class="chapter-number">↗</span><strong>Question gallery</strong><small>Find practice by topic and subtopic.</small></a></li>
 <li><a href="#outcome-reference"><span class="chapter-number">↗</span><strong>Learning outcomes</strong><small>Junior Cycle reference.</small></a></li>
 </ol>
@@ -502,6 +503,26 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 </details>
 <p class="note">Data © Met Éireann, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://data.gov.ie/dataset/shannon-airport-monthly-data">Shannon Airport monthly data</a> and <a href="https://clidata.met.ie/cli/grids/">national monthly rainfall grids</a>. Ireland values are the mean of the monthly totals across 70,091 one-kilometre grid cells, rounded to one decimal place. This pilot lesson is a fixed May–October 2025 snapshot.</p>
 </section>
+<section class="opening" id="first-year-probability" aria-labelledby="first-year-probability-title">
+<p class="lesson-kicker">First Year Probability</p>
+<h2 id="first-year-probability-title">Start with an experiment</h2>
+<p>Put <strong>three red, two blue and one green counter</strong> into a bag. If you draw without looking, which colour would you back? Which might surprise you?</p>
+<p><strong>Try it.</strong> Work in pairs. One person draws a counter. The other records a tally. Put the counter back, shake the bag and swap roles. After ten draws, make three bars: red, blue and green.</p>
+<p><a href="https://ronandownes.github.io/apps/probability/first-year/">Open the experiment: One more draw →</a></p>
+<h3>What did our experiment actually tell us?</h3>
+<p>Compare your tallies with a neighbouring pair. If they differ, can both be right? The <strong>outcome</strong> is the colour you got on one draw. An <strong>event</strong> is what you’re checking for, such as getting blue, or getting anything except red.</p>
+<p>Before the draw, each of the six <em>counters</em> has the same chance. That doesn’t make the three <em>colours</em> equally likely. Blue can happen in two of the six equally likely ways, so its probability is <strong>2/6 = 1/3</strong>. If blue turned up four times in ten draws, its <strong>observed frequency</strong> was four and its <strong>relative frequency</strong> was 4/10. That records what happened, not what must happen next.</p>
+<h3>Keep the experiment going</h3>
+<ol>
+<li>You didn’t get green after ten draws. Is green impossible? Explain without looking at anyone’s tally.</li>
+<li>Two pairs got blue 2 times out of 10 and 5 times out of 10. What is the combined relative frequency? Is that the exact chance of blue?</li>
+<li>Swap to a bag with two of each colour. Which prediction changes? Work out the chance of <em>not</em> drawing red.</li>
+<li>Design a six-counter bag in which green is impossible and red is twice as likely as blue. Draw the contents and explain why it works.</li>
+</ol>
+<details class="check"><summary>Check your thinking</summary>
+<ol><li>No. The green counter is still in the bag.</li><li>7/20, or 35%. It describes the twenty draws; the original bag gives an exact model chance of 1/3.</li><li>No colour is more likely now. Four of the six counters are not red, so the chance is 4/6 = 2/3.</li><li>Four red, two blue, no green. Four equally likely outcomes give red and two give blue.</li></ol></details>
+<p><strong>Before you leave:</strong> “If a six-counter bag has three red counters, then exactly three of the next six draws will be red.” True or false? Say why.</p>
+</section>
 <details class="reference" id="outcome-reference"><summary>Learning outcomes reference</summary>
 <p class="note">Select an outcome to read a short teaching summary. The codes follow the specification; the wording here is a working draft.</p>
 <div class="strand-grid"><section class="strand" id="algebra" aria-labelledby="algebra-title"><h3 id="algebra-title">Algebra and functions</h3><p class="note">Patterns, expressions and relationships</p><ul class="outcomes"><li id="af-1"><details><summary><span class="code">AF.1</span><span class="label">Patterns and relationships</span></summary><div class="outcome-body"><p>Use tables, graphs, words or algebra to describe a pattern and distinguish types of change.</p></div></details></li>
@@ -566,7 +587,7 @@ function tallyGroups(n){return [Math.min(5,n),Math.max(0,n-5)].filter(Boolean);}
 const menu=document.getElementById('menu');
 menu.querySelector('nav').addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false;});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus();}});
-const bookViews=['preface','counting','algebra-first','simultaneous-equations','solving-quadratic-equations','question-gallery','descriptive-statistics','outcome-reference'].map(id=>document.getElementById(id));
+const bookViews=['preface','counting','algebra-first','simultaneous-equations','solving-quadratic-equations','question-gallery','descriptive-statistics','first-year-probability','outcome-reference'].map(id=>document.getElementById(id));
 const routingHome=document.getElementById('book-home'),routingCover=document.getElementById('book-cover'),routingToolbar=document.getElementById('book-toolbar');
 function openAnchor(){
  const fragment=location.hash.slice(1);
