@@ -195,7 +195,7 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 
 html.potato-only main{padding:.75rem;max-width:38rem;min-height:0}html.potato-only .book-header,html.potato-only footer,html.potato-only #screen,html.potato-only #counting>:not(#successor),html.potato-only #successor>:not(#successor-title):not(.potato-rhyme):not(#potato-intro):not(#potato-workbench):not(#potato-foundations):not(#potato-quiz){display:none!important}
 html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #successor-title{font-size:1.55rem}
-</style><script>if(new URLSearchParams(location.search).get('activity')==='potatoes'){document.documentElement.classList.add('potato-only');if(!location.hash)location.replace('#successor');}</script></head>
+</style><script>if(new URLSearchParams(location.search).get('activity')==='potatoes'){location.replace('https://ronandownes.github.io/apps/number/potato-counting/');}</script></head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="count-strawberry" viewBox="0 0 84 70">
  <g stroke="#151515" stroke-linecap="round" stroke-linejoin="round">
@@ -242,27 +242,9 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <p class="count-intention"><strong>Learning intention</strong> Count a collection one unit at a time, forwards and backwards.</p>
 <section id="successor" aria-labelledby="successor-title">
 <h3 id="successor-title">One potato</h3>
-<div class="potato-rhyme" style="line-height:1.55;margin:.8em 0 1em;text-align:center"><strong>One potato, two potato,<br>Three potatoes, four!<br>Five potatoes, six potatoes,<br>Seven potatoes, <span style="color:#176842;font-size:1.15em">more!</span></strong></div>
-<div id="potato-intro"><p><strong>Counting begins with things.</strong> This is mathematics at a practical level: counting physical objects. Our first potato is already on the table. This is our unit. A large potato counts as one, and so does a small potato.</p><p>Say the rhyme aloud. Tap the table to add one potato at a time. Count in words; we are exploring numbers before writing them as digits. Later, we will represent the potatoes by dots.</p></div>
-<div class="successor-demo" id="potato-workbench">
-<p id="successor-count" aria-live="polite" aria-atomic="true">One potato. This is our unit.</p>
-<button type="button" class="potato-field" id="successor-add" aria-label="Add one potato">
-<span id="successor-potatoes" class="potato-pile" aria-hidden="true"></span>
-<span id="potato-instruction" class="potato-instruction">Tap to add one potato.</span>
-</button>
-<div class="successor-actions"><button type="button" class="count-again" id="potato-movie" aria-pressed="false">Play the counting film</button></div>
-<p id="potato-message" role="status">One is the smallest natural number.</p>
-</div>
-<div id="potato-foundations"><h4>Counting forwards — no upper bound</h4>
-<p>Could we have kept going? Of course. Every natural number has a <strong>successor</strong>: the next natural number, obtained by adding one. There is no largest natural number and no upper bound. We stopped the activity at twenty because we had made our point, not because counting had to stop.</p>
-<h4>Counting backwards — a lower bound</h4>
-<p>Taking away one gives the <strong>predecessor</strong>, provided that the result is still a natural number. Every natural number other than one has exactly one natural-number predecessor.</p>
-<p><strong>One is the smallest natural number. This is our unit.</strong> In this book, the natural numbers start at one. They are bounded below by one. One is their least element. One has no predecessor among the natural numbers, so our unit stays on the table.</p>
-<h4>The Peano axioms</h4>
-<p>Two fundamental principles of the Peano axioms are already visible in our practical counting activity: every natural number has a successor, and one is not the successor of any natural number. We can always move forwards, but we cannot move backwards from our unit and remain in the natural numbers.</p>
-<p>We are counting physical things. Later, we will make an abstraction: instead of drawing potatoes, we can use dots. The objects will change, but the number will stay the same.</p></div>
+<p><a href="https://ronandownes.github.io/apps/number/potato-counting/">Open the counting app on its own</a></p>
+<iframe id="potato-embed" title="One potato — counting and our unit" src="https://ronandownes.github.io/apps/number/potato-counting/?embed=1" style="display:block;width:100%;height:1300px;border:0" loading="eager"></iframe>
 <details class="check"><summary>When counting in fives, what follows twenty?</summary><p>In the natural numbers, the successor of twenty is twenty-one. In the sequence five, ten, fifteen, twenty, … the next <strong>multiple of five</strong> is twenty-five.</p></details>
-<form id="potato-quiz" class="unit-assess"><fieldset><legend id="potato-quiz-question">Quick check</legend><div id="potato-quiz-options"></div><button type="submit" class="count-again">Check my answer</button> <button type="button" class="count-again" id="potato-quiz-next" hidden>Next question</button><p class="unit-feedback" role="status" id="potato-quiz-feedback"></p></fieldset></form>
 <details class="check" id="potato-more"><summary>More on successors and predecessors</summary>
 <details class="check" id="successor-diagram"><summary>Successor</summary><div class="frayer-grid">
 <div><strong>In plain English</strong><p>The one that comes next when you count.</p></div>
@@ -587,112 +569,9 @@ function openAnchor(){
  window.requestAnimationFrame(()=>current===selected?window.scrollTo(0,0):current.scrollIntoView());
 }
 window.addEventListener('hashchange',openAnchor);openAnchor();
+window.addEventListener('message',event=>{const frame=document.getElementById('potato-embed');if(frame&&event.origin==='https://ronandownes.github.io'&&event.source===frame.contentWindow&&event.data?.type==='wcm-potato-height'&&Number.isFinite(event.data.height)&&event.data.height>0&&event.data.height<100000){frame.style.height=Math.ceil(event.data.height)+'px';}});
 (() => {
- const add=document.getElementById('successor-add'), workbench=document.getElementById('potato-workbench');
- const pile=document.getElementById('successor-potatoes'), count=document.getElementById('successor-count');
- const instruction=document.getElementById('potato-instruction'), message=document.getElementById('potato-message');
- const movie=document.getElementById('potato-movie');
- const small=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'];
- const tens=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
- function say(n){
-   if(n<20)return small[n];
-   if(n<100)return tens[Math.floor(n/10)]+(n%10?'‑'+small[n%10]:'');
-   if(n<1000)return small[Math.floor(n/100)]+' hundred'+(n%100?' and '+say(n%100):'');
-   for(const [power,unit] of [[1e15,'quadrillion'],[1e12,'trillion'],[1e9,'billion'],[1e6,'million'],[1000,'thousand']]){
-     if(n>=power){const rest=n%power;return say(Math.floor(n/power))+' '+unit+(rest?(rest<100?' and ':' ')+say(rest):'');}
-   }
- }
- const icon='<svg viewBox="0 0 44 31" focusable="false"><path d="M42 12c-1-8-10-12-19-11C15 2 4 4 2 12c-2 7 3 14 12 17 10 4 20 1 25-6 3-3 4-8 3-11Z" fill="#b88045" stroke="#694625" stroke-width="1.25"/><path d="M13 8h1m13 7h1m-9 5h1m13 2h1m-12-12h1m-13 6h1" stroke="#76502e" stroke-linecap="round" stroke-width="1.8"/></svg>';
- const LIMIT=20;
- const WIDTH=540, HEIGHT=360, MARGIN_X=24, MARGIN_Y=20, GAP_X=48, GAP_Y=39;
- const turningMessage='The natural numbers have no upper bound. We could keep counting forever. But we’ve made our point, and we need to keep our learning moving. Right now, we’re exploring the idea of number, without worrying about numerals, figures or digits. You learned to talk long before you learned to write. Now take the potatoes away, one at a time.';
- const nothingMessage='Don’t be silly! This is about potatoes, not about nothing. It took humans a long time to get used to the idea of nothing as a number. We’ll come back to that. One is the smallest natural number, and this is our unit. It stays on the table.';
- let units=0, timer=null, backwards=false;
- const positions=[];
- function findSpace(){
-   const nx=WIDTH-2*MARGIN_X+1, ny=HEIGHT-2*MARGIN_Y+1;
-   const free=(x,y)=>positions.every(p=>Math.abs(p.x-x)>=GAP_X||Math.abs(p.y-y)>=GAP_Y);
-   for(let i=0;i<200;i++){
-     const x=MARGIN_X+Math.floor(Math.random()*nx), y=MARGIN_Y+Math.floor(Math.random()*ny);
-     if(free(x,y))return {x,y};
-   }
-   // A bounded exhaustive fallback from a random starting location.
-   // Even with nineteen potatoes, the excluded grid points cannot cover the table.
-   const origin=Math.floor(Math.random()*nx*ny);
-   for(let i=0;i<nx*ny;i++){
-     const k=(origin+i)%(nx*ny), x=MARGIN_X+k%nx, y=MARGIN_Y+Math.floor(k/nx);
-     if(free(x,y))return {x,y};
-   }
-   throw new Error('No free space for another potato');
- }
- function addUnit(){
-   if(units>=LIMIT)return;
-   const point=findSpace();
-   const potato=document.createElement('span');potato.innerHTML=icon;
-   potato.style.setProperty('--x',(point.x/WIDTH*100)+'%');
-   potato.style.setProperty('--y',(point.y/HEIGHT*100)+'%');
-   potato.style.setProperty('--turn',(Math.random()*22-11)+'deg');
-   positions.push(point);pile.append(potato);units++;
-   if(units===LIMIT)backwards=true;
- }
- function removeUnit(){
-   if(units<=1)return;
-   pile.lastElementChild.remove();positions.pop();units--;
- }
- function draw(){
-   const word=say(units), atTurn=units===LIMIT, finished=backwards&&units===1;
-   workbench.setAttribute('data-single-unit',String(units===1));
-   count.textContent=word[0].toUpperCase()+word.slice(1)+(units===1?' potato. This is our unit.':atTurn?' potatoes!':' potatoes.');
-   add.setAttribute('aria-label',backwards?'Take away one potato':'Add one potato');
-   instruction.textContent=finished?'Our unit stays on the table.':backwards?'Tap to take one potato away.':'Tap to add one potato.';
-   message.textContent=atTurn?turningMessage:units===1?'One is the smallest natural number.'+(finished?' The natural numbers are bounded below by one. Our unit stays on the table.':''):'';
- }
- function stopMovie(){
-   clearTimeout(timer);timer=null;
-   movie.textContent=backwards&&units===1?'Play again':!backwards&&units===1?'Play the counting film':units===LIMIT?'Continue counting backwards':'Continue the counting film';
-   movie.setAttribute('aria-pressed','false');
- }
- function step(){
-   if(backwards&&units===1){message.textContent=nothingMessage;return;}
-   if(backwards)removeUnit();else addUnit();
-   draw();
- }
- function filmTick(){
-   step();
-   if(units===LIMIT||(backwards&&units===1)){stopMovie();return;}
-   timer=setTimeout(filmTick,850);
- }
- add.addEventListener('click',()=>{stopMovie();step();stopMovie()});
- movie.addEventListener('click',()=>{
-   if(timer!==null){stopMovie();return;}
-   if(backwards&&units===1){backwards=false;draw();}
-   movie.textContent='Pause the film';movie.setAttribute('aria-pressed','true');filmTick();
- });
- document.addEventListener('visibilitychange',()=>{if(document.hidden && timer!==null)stopMovie()});
- addUnit();draw();
- const quizItems=[
-  ['A small potato and a large potato are on the table. How many units?', ['One','Two','Three'],1,'Each potato is one unit, whatever its size.'],
-  ['You add one potato to seven. Which word comes next?', ['Six','Eight','Nine'],1,'Eight is the successor of seven.'],
-  ['You take one potato away from twelve. How many remain?', ['Thirteen','Ten','Eleven'],2,'Eleven is the predecessor of twelve.'],
-  ['Which word follows nineteen when you count forwards?', ['Twenty','Eighteen','Twenty-one'],0,'One more than nineteen is twenty.'],
-  ['Counting backwards from three, what do you say next?', ['One','Two','Four'],1,'Three, two, one. Each step takes away one unit.'],
-  ['You have one potato in our counting activity. What happens when you reach one?', ['Start again at two','Take away the last potato','Leave the unit on the table'],2,'One is the smallest natural number in this book. This is our unit. It has no predecessor in this set.']
- ];
- let quizIndex=0;
- const quiz=document.getElementById('potato-quiz'), next=document.getElementById('potato-quiz-next'), feedback=document.getElementById('potato-quiz-feedback');
- function drawQuiz(){
-   const [q,options]=quizItems[quizIndex];document.getElementById('potato-quiz-question').textContent=q;
-   const box=document.getElementById('potato-quiz-options');box.replaceChildren();
-   options.forEach((v,i)=>{const label=document.createElement('label');label.className='unit-option';const radio=document.createElement('input');radio.type='radio';radio.name='potato-choice';radio.value=i;label.append(radio,' '+v);box.append(label)});
-   feedback.textContent='';next.hidden=true;
- }
- quiz.addEventListener('submit',e=>{e.preventDefault();const choice=quiz.querySelector(':checked');if(!choice){feedback.textContent='Choose an answer first.';return;}
-   const correct=Number(choice.value)===quizItems[quizIndex][2];feedback.textContent=(correct?'Yes. ':'Try the potatoes and choose again. ')+quizItems[quizIndex][3];
-   next.hidden=!correct;next.textContent=quizIndex===quizItems.length-1?'Start the quiz again':'Next question';
- });
- next.addEventListener('click',()=>{quizIndex=(quizIndex+1)%quizItems.length;drawQuiz();quiz.querySelector('input').focus()});
- drawQuiz();
- const group=document.getElementById('group-ten'), reading=document.getElementById('place-reading');
+  const group=document.getElementById('group-ten'), reading=document.getElementById('place-reading');
  let grouped=false;
  group.addEventListener('click',()=>{
   grouped=!grouped;
