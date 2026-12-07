@@ -193,7 +193,7 @@ footer{font-size:.84em;border-top:1px solid var(--line);padding-top:.65em;margin
 #successor-count{font-family:Georgia,serif;font-size:clamp(1.45rem,4vw,2.1rem);color:var(--ink)}
 #potato-message{min-height:2.4em;font-size:.92em}#potato-take:disabled{opacity:.52}#potato-quiz{margin:1rem 0}#potato-workbench button{touch-action:manipulation}
 
-html.potato-only main{padding:.75rem;max-width:38rem;min-height:0}html.potato-only .book-header,html.potato-only footer,html.potato-only #screen,html.potato-only #counting>:not(#successor),html.potato-only #successor>:not(#successor-title):not(#potato-workbench):not(#potato-quiz){display:none!important}
+html.potato-only main{padding:.75rem;max-width:38rem;min-height:0}html.potato-only .book-header,html.potato-only footer,html.potato-only #screen,html.potato-only #counting>:not(#successor),html.potato-only #successor>:not(#successor-title):not(.potato-rhyme):not(#potato-intro):not(#potato-workbench):not(#potato-quiz){display:none!important}
 html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #successor-title{font-size:1.55rem}
 </style><script>if(new URLSearchParams(location.search).get('activity')==='potatoes'){document.documentElement.classList.add('potato-only');if(!location.hash)location.replace('#successor');}</script></head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -244,7 +244,7 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <section id="successor" aria-labelledby="successor-title">
 <h3 id="successor-title">One potato</h3>
 <div class="potato-rhyme" style="line-height:1.55;margin:.8em 0 1em;text-align:center"><strong>One potato, two potato,<br>Three potatoes, four!<br>Five potatoes, six potatoes,<br>Seven potatoes, <span style="color:#176842;font-size:1.15em">more!</span></strong></div>
-<p>Say the rhyme aloud. Tap the table to put down one potato at a time. Watch the counting word change. After the rhyme, keep counting in words until you reach twenty.</p>
+<p id="potato-intro">Say the rhyme aloud. Tap the table to put down one potato at a time. Watch the counting word change. After the rhyme, keep counting in words until you reach twenty.</p>
 <div class="successor-demo" id="potato-workbench">
 <p id="successor-count" aria-live="polite" aria-atomic="true">Ready for the first potato?</p>
 <button type="button" class="potato-field" id="successor-add" aria-label="Add one potato">
