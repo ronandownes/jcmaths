@@ -251,13 +251,13 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <span id="successor-potatoes" class="potato-pile" aria-hidden="true"></span>
 <span id="potato-instruction" class="potato-instruction">Tap to put one potato on the table.</span>
 </button>
-<div class="successor-actions"><button type="button" class="count-again" id="potato-take" disabled>Take one away</button><button type="button" class="count-again" id="potato-movie" aria-pressed="false">Play the counting film</button></div>
+<div class="successor-actions"><button type="button" class="count-again" id="potato-movie" aria-pressed="false">Play the counting film</button></div>
 <p id="potato-message" role="status">Say “one” as you place your first unit.</p>
 </div>
-<p><strong>But could we keep going?</strong> We stopped at twenty because that is plenty of potatoes, not because we ran out of counting numbers. What word comes next? Twenty-one. We can always add one more.</p>
+<p><strong>Could we have kept going?</strong> Of course. Twenty-one comes after twenty. We can always add one more. The counting numbers do not run out.</p>
 <p>When you add one, the next counting word names the <strong>successor</strong>. Think of the person who comes next in line to the throne. With counting numbers, there is exactly one step between a number and its successor.</p>
-<h4>We’ve changed our minds about dinner</h4>
-<p>We’ll cook another day. Take the potatoes away one by one. Say the words as you go: twenty, nineteen, eighteen, seventeen… Each step takes you to the <strong>predecessor</strong>, one less than where you started.</p>
+<h4>Counting backwards</h4>
+<p>As we took the potatoes away one by one, we said: twenty, nineteen, eighteen, seventeen, … Each step took us to the <strong>predecessor</strong>, one less than where we started.</p>
 <p><strong>Stop at one.</strong> Leave that last potato on the table. One is our unit. We can make every other counting number by adding one again. In the counting numbers used in this book, one has no predecessor.</p>
 <details class="check"><summary>When counting in fives, what follows twenty?</summary><p>In the natural numbers, the successor of twenty is twenty-one. In the sequence five, ten, fifteen, twenty, … the next <strong>multiple of five</strong> is twenty-five.</p></details>
 <form id="potato-quiz" class="unit-assess"><fieldset><legend id="potato-quiz-question">Quick check</legend><div id="potato-quiz-options"></div><button type="submit" class="count-again">Check my answer</button> <button type="button" class="count-again" id="potato-quiz-next" hidden>Next question</button><p class="unit-feedback" role="status" id="potato-quiz-feedback"></p></fieldset></form>
@@ -586,7 +586,7 @@ function openAnchor(){
 }
 window.addEventListener('hashchange',openAnchor);openAnchor();
 (() => {
- const add=document.getElementById('successor-add'), take=document.getElementById('potato-take');
+ const add=document.getElementById('successor-add');
  const pile=document.getElementById('successor-potatoes'), count=document.getElementById('successor-count');
  const instruction=document.getElementById('potato-instruction'), message=document.getElementById('potato-message');
  const movie=document.getElementById('potato-movie');
@@ -602,35 +602,45 @@ window.addEventListener('hashchange',openAnchor);openAnchor();
  }
  const icon='<svg viewBox="0 0 44 31" focusable="false"><path d="M42 12c-1-8-10-12-19-11C15 2 4 4 2 12c-2 7 3 14 12 17 10 4 20 1 25-6 3-3 4-8 3-11Z" fill="#b88045" stroke="#694625" stroke-width="1.25"/><path d="M13 8h1m13 7h1m-9 5h1m13 2h1m-12-12h1m-13 6h1" stroke="#76502e" stroke-linecap="round" stroke-width="1.8"/></svg>';
  const LIMIT=20;
- let units=0, timer=null;
+ const turningMessage='I did say we could keep going forever, but forever would take far too long! Right now, we’re exploring the idea of number, without worrying about numerals, figures or digits. You learned to talk long before you learned to write. Now take the potatoes away, one at a time.';
+ const nothingMessage='Don’t be silly! This is about potatoes, not about nothing. It took humans a long time to get used to the idea of nothing as a number. We’ll come back to that.';
+ let units=0, timer=null, backwards=false;
  function addUnit(){
    if(units>=LIMIT)return;
    const potato=document.createElement('span');potato.innerHTML=icon;potato.style.setProperty('--turn',((units*7)%23-11)+'deg');pile.append(potato);units++;
+   if(units===LIMIT)backwards=true;
  }
  function removeUnit(){if(units<=1)return;pile.lastElementChild.remove();units--;}
- function draw(directionTaken){
-   const word=say(units), atLimit=units>=LIMIT;
-   count.textContent=units===0?'Ready for the first potato?':word[0].toUpperCase()+word.slice(1)+(units===1?' potato. This is our unit.':atLimit?' potatoes!':' potatoes.');
-   add.disabled=atLimit;add.setAttribute('aria-disabled',String(atLimit));
-   instruction.textContent=atLimit?'That’s plenty of potatoes!':units?'Tap to add one potato.':'Tap to put one potato on the table.';
-   take.disabled=units<=1;
-   message.textContent=atLimit?'That’s enough.':units===0?'Say “one” as you place your first unit.':units===1?'One stays on the table. One has no predecessor in our counting numbers.':directionTaken<0?'One less. You have reached the predecessor.':'One more. You have reached the successor.';
+ function draw(){
+   const word=say(units), atTurn=units===LIMIT, finished=backwards&&units===1;
+   count.textContent=units===0?'Ready for the first potato?':word[0].toUpperCase()+word.slice(1)+(units===1?' potato.':atTurn?' potatoes!':' potatoes.');
+   add.setAttribute('aria-label',backwards?'Take away one potato':'Add one potato');
+   instruction.textContent=backwards?'Tap to take one potato away.':units?'Tap to add one potato.':'Tap to put one potato on the table.';
+   message.textContent=atTurn?turningMessage:finished?'One potato. Leave that one on the table.':units===0?'Say “one” as you place your first unit.':'';
  }
- function stopMovie(){clearTimeout(timer);timer=null;movie.textContent='Play the counting film';movie.setAttribute('aria-pressed','false');}
+ function stopMovie(){
+   clearTimeout(timer);timer=null;
+   movie.textContent=backwards&&units===1?'Play again':units===0?'Play the counting film':'Continue the counting film';
+   movie.setAttribute('aria-pressed','false');
+ }
+ function step(){
+   if(backwards&&units===1){message.textContent=nothingMessage;return;}
+   if(backwards)removeUnit();else addUnit();
+   draw();
+ }
  function filmTick(){
-   if(units>=LIMIT){stopMovie();draw(1);return;}
-   addUnit();draw(1);
-   if(units>=LIMIT){stopMovie();return;}
-   timer=setTimeout(filmTick,850);
+   step();
+   if(backwards&&units===1){stopMovie();return;}
+   timer=setTimeout(filmTick,units===LIMIT?12000:850);
  }
- add.addEventListener('click',()=>{if(units>=LIMIT)return;stopMovie();addUnit();draw(1)});
- take.addEventListener('click',()=>{stopMovie();removeUnit();draw(-1)});
+ add.addEventListener('click',()=>{stopMovie();step();stopMovie()});
  movie.addEventListener('click',()=>{
-   if(timer!==null){stopMovie();message.textContent='Film paused. Tap the table or take one away to carry on.';return;}
-   pile.replaceChildren();units=0;movie.textContent='Pause the film';movie.setAttribute('aria-pressed','true');filmTick();
+   if(timer!==null){stopMovie();return;}
+   if(backwards&&units===1){pile.replaceChildren();units=0;backwards=false;draw();}
+   movie.textContent='Pause the film';movie.setAttribute('aria-pressed','true');filmTick();
  });
  document.addEventListener('visibilitychange',()=>{if(document.hidden && timer!==null)stopMovie()});
- draw(1);
+ draw();
  const quizItems=[
   ['A small potato and a large potato are on the table. How many units?', ['One','Two','Three'],1,'Each potato is one unit, whatever its size.'],
   ['You add one potato to seven. Which word comes next?', ['Six','Eight','Nine'],1,'Eight is the successor of seven.'],
