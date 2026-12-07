@@ -614,7 +614,7 @@ window.addEventListener('hashchange',openAnchor);openAnchor();
    add.disabled=atLimit;add.setAttribute('aria-disabled',String(atLimit));
    instruction.textContent=atLimit?'That’s plenty of potatoes!':units?'Tap to add one potato.':'Tap to put one potato on the table.';
    take.disabled=units<=1;
-   message.textContent=atLimit?'Good grief! Who would ever need to count that many potatoes? Let’s stop there. But could we keep going?':units===0?'Say “one” as you place your first unit.':units===1?'One stays on the table. One has no predecessor in our counting numbers.':directionTaken<0?'One less. You have reached the predecessor.':'One more. You have reached the successor.';
+   message.textContent=atLimit?'That’s enough.':units===0?'Say “one” as you place your first unit.':units===1?'One stays on the table. One has no predecessor in our counting numbers.':directionTaken<0?'One less. You have reached the predecessor.':'One more. You have reached the successor.';
  }
  function stopMovie(){clearTimeout(timer);timer=null;movie.textContent='Play the counting film';movie.setAttribute('aria-pressed','false');}
  function filmTick(){
