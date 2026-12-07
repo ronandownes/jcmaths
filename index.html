@@ -243,7 +243,8 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <p><strong>Counting begins with things.</strong> Imagine a potato on the kitchen table. Counting tells us how many things we have. Today our unit is <em>one potato</em>. A large potato counts as one. A small potato counts as one too.</p>
 <section id="successor" aria-labelledby="successor-title">
 <h3 id="successor-title">One potato</h3>
-<p>Say the words before writing any numerals. Tap the table to put down a potato. Watch the word above it change each time.</p>
+<div class="potato-rhyme" style="line-height:1.55;margin:.8em 0 1em;text-align:center"><strong>One potato, two potato,<br>Three potatoes, four!<br>Five potatoes, six potatoes,<br>Seven potatoes, <span style="color:#176842;font-size:1.15em">more!</span></strong></div>
+<p>Say the rhyme aloud. Tap the table to put down one potato at a time. Watch the counting word change. After the rhyme, keep counting in words until you reach twenty.</p>
 <div class="successor-demo" id="potato-workbench">
 <p id="successor-count" aria-live="polite" aria-atomic="true">Ready for the first potato?</p>
 <button type="button" class="potato-field" id="successor-add" aria-label="Add one potato">
@@ -253,12 +254,11 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <div class="successor-actions"><button type="button" class="count-again" id="potato-take" disabled>Take one away</button><button type="button" class="count-again" id="potato-movie" aria-pressed="false">Play the counting film</button></div>
 <p id="potato-message" role="status">Say “one” as you place your first unit.</p>
 </div>
-<p>“One potato, two potatoes, three potatoes, four. Five potatoes, six potatoes, seven potatoes, more.” What comes after seven? Eight potatoes. Nine potatoes. Ten potatoes. Keep the rhythm going through twelve, fifteen and twenty.</p>
+<p><strong>But could we keep going?</strong> We stopped at twenty because that is plenty of potatoes, not because we ran out of counting numbers. What word comes next? Twenty-one. We can always add one more.</p>
 <p>When you add one, the next counting word names the <strong>successor</strong>. Think of the person who comes next in line to the throne. With counting numbers, there is exactly one step between a number and its successor.</p>
 <h4>We’ve changed our minds about dinner</h4>
 <p>We’ll cook another day. Take the potatoes away one by one. Say the words as you go: twenty, nineteen, eighteen, seventeen… Each step takes you to the <strong>predecessor</strong>, one less than where you started.</p>
 <p><strong>Stop at one.</strong> Leave that last potato on the table. One is our unit. We can make every other counting number by adding one again. In the counting numbers used in this book, one has no predecessor.</p>
-<p class="math" aria-label="The natural numbers are one, two, three, and so on">ℕ = {1, 2, 3, …}</p>
 <details class="check"><summary>When counting in fives, what follows twenty?</summary><p>In the natural numbers, the successor of twenty is twenty-one. In the sequence five, ten, fifteen, twenty, … the next <strong>multiple of five</strong> is twenty-five.</p></details>
 <form id="potato-quiz" class="unit-assess"><fieldset><legend id="potato-quiz-question">Quick check</legend><div id="potato-quiz-options"></div><button type="submit" class="count-again">Check my answer</button> <button type="button" class="count-again" id="potato-quiz-next" hidden>Next question</button><p class="unit-feedback" role="status" id="potato-quiz-feedback"></p></fieldset></form>
 <details class="check" id="potato-more"><summary>More on successors and predecessors</summary>
@@ -286,8 +286,8 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <p>Keep making the same <strong>vertical mark</strong>. When you reach the fifth, draw a <strong>rising diagonal stroke</strong> across the first four. Now five stands out and you can start a new group.</p>
 <div class="tally-workbench"><button type="button" class="count-again" id="tally-add">Add one tally mark</button> <button type="button" class="count-again" id="tally-reset">Start again</button><div class="count-tally" id="tally-marks" role="img" aria-label="No tally marks"></div><p id="tally-readout" role="status">No marks yet.</p></div>
 <p>Try reaching ten. You’ll see two groups of five. Grouping by five makes tallies quick to read; in our usual place-value system it takes <em>ten</em> ones to make one ten.</p><p><a href="#writing-numbers">Next: figures, digits and writing ten →</a></p></section>
-<p class="math">1, 2, 3, 4, 5, …</p>
-<p>The three dots are an <strong>ellipsis</strong>. Here they mean the list continues. However far you’ve gone, you can always add 1 again. There is no last counting number. <strong>Infinity is not a counting number you eventually reach.</strong></p>
+<p>One, two, three, four, five, …</p>
+<p>The three dots are an <strong>ellipsis</strong>. Here they mean the list continues. However far you’ve gone, you can always add one again. There is no last counting number. <strong>Infinity is not a counting number you eventually reach.</strong></p>
 <details class="history"><summary>Imagine a question young Gauss might ask</summary><p>Imagine the young Carl Friedrich Gauss at a kitchen table: “What comes after three? And after four? Can we always add another one?” Try his question yourself. Is there ever a last counting number?</p><p class="note">This scene is imagined, not a story we know happened.</p></details>
 </section>
 <section class="chapter-passage" id="unit-exercise" aria-labelledby="unit-exercise-title">
@@ -318,6 +318,8 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <button type="button" class="count-again" id="group-ten" aria-pressed="false">Group ten ones</button>
 </div>
 <p><strong>10 means one ten and zero ones left over.</strong> What do 11 and 12 mean?</p>
+<p>Now that we can write numbers in digits, we can also write our set of natural numbers:</p>
+<p class="math" aria-label="The natural numbers are one, two, three, and so on">ℕ = {1, 2, 3, …}</p>
 </section>
 <section class="chapter-passage" id="multiples-and-factors" aria-labelledby="multiples-title">
 <h3 id="multiples-title">Multiples and factors</h3>
@@ -599,29 +601,33 @@ window.addEventListener('hashchange',openAnchor);openAnchor();
    }
  }
  const icon='<svg viewBox="0 0 44 31" focusable="false"><path d="M42 12c-1-8-10-12-19-11C15 2 4 4 2 12c-2 7 3 14 12 17 10 4 20 1 25-6 3-3 4-8 3-11Z" fill="#b88045" stroke="#694625" stroke-width="1.25"/><path d="M13 8h1m13 7h1m-9 5h1m13 2h1m-12-12h1m-13 6h1" stroke="#76502e" stroke-linecap="round" stroke-width="1.8"/></svg>';
- let units=0, timer=null, direction=1;
+ const LIMIT=20;
+ let units=0, timer=null;
  function addUnit(){
+   if(units>=LIMIT)return;
    const potato=document.createElement('span');potato.innerHTML=icon;potato.style.setProperty('--turn',((units*7)%23-11)+'deg');pile.append(potato);units++;
  }
  function removeUnit(){if(units<=1)return;pile.lastElementChild.remove();units--;}
  function draw(directionTaken){
-   const word=say(units);count.textContent=units===0?'Ready for the first potato?':word[0].toUpperCase()+word.slice(1)+(units===1?' potato. This is our unit.':' potatoes.');
-   instruction.textContent=units?'Tap to add one potato.':'Tap to put one potato on the table.';
+   const word=say(units), atLimit=units>=LIMIT;
+   count.textContent=units===0?'Ready for the first potato?':word[0].toUpperCase()+word.slice(1)+(units===1?' potato. This is our unit.':atLimit?' potatoes!':' potatoes.');
+   add.disabled=atLimit;add.setAttribute('aria-disabled',String(atLimit));
+   instruction.textContent=atLimit?'That’s plenty of potatoes!':units?'Tap to add one potato.':'Tap to put one potato on the table.';
    take.disabled=units<=1;
-   message.textContent=units===0?'Say “one” as you place your first unit.':units===1?'One stays on the table. One has no predecessor in our counting numbers.':directionTaken<0?'One less. You have reached the predecessor.':'One more. You have reached the successor.';
+   message.textContent=atLimit?'Good grief! Who would ever need to count that many potatoes? Let’s stop there. But could we keep going?':units===0?'Say “one” as you place your first unit.':units===1?'One stays on the table. One has no predecessor in our counting numbers.':directionTaken<0?'One less. You have reached the predecessor.':'One more. You have reached the successor.';
  }
  function stopMovie(){clearTimeout(timer);timer=null;movie.textContent='Play the counting film';movie.setAttribute('aria-pressed','false');}
  function filmTick(){
-   if(direction===1 && units===20){direction=-1;message.textContent='Twenty potatoes. Dinner is off. Take them away one at a time.';timer=setTimeout(filmTick,2100);return;}
-   if(direction===-1 && units===1){stopMovie();draw(-1);return;}
-   if(direction===1)addUnit();else removeUnit();draw(direction);
+   if(units>=LIMIT){stopMovie();draw(1);return;}
+   addUnit();draw(1);
+   if(units>=LIMIT){stopMovie();return;}
    timer=setTimeout(filmTick,850);
  }
- add.addEventListener('click',()=>{stopMovie();addUnit();draw(1)});
+ add.addEventListener('click',()=>{if(units>=LIMIT)return;stopMovie();addUnit();draw(1)});
  take.addEventListener('click',()=>{stopMovie();removeUnit();draw(-1)});
  movie.addEventListener('click',()=>{
    if(timer!==null){stopMovie();message.textContent='Film paused. Tap the table or take one away to carry on.';return;}
-   pile.replaceChildren();units=0;direction=1;movie.textContent='Pause the film';movie.setAttribute('aria-pressed','true');filmTick();
+   pile.replaceChildren();units=0;movie.textContent='Pause the film';movie.setAttribute('aria-pressed','true');filmTick();
  });
  document.addEventListener('visibilitychange',()=>{if(document.hidden && timer!==null)stopMovie()});
  draw(1);
