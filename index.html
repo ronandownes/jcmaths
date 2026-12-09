@@ -448,18 +448,21 @@ html.potato-only #counting{border:0;margin:0;padding:0}html.potato-only #success
 <p class="lesson-kicker">Statistics · Reading data</p>
 <h2 id="descriptive-statistics-title">Descriptive Statistics</h2>
 <section id="recent-rainfall" aria-labelledby="recent-rainfall-title">
-<h3 id="recent-rainfall-title">What was the rainfall like at our local weather station over the last six published months?</h3>
-<p>Pick your county and check a station. Which month was wettest? Which was driest? How much greater was the rainfall in the wettest month?</p>
+<h3 id="recent-rainfall-title">How much rain fell at a station near you?</h3>
+<iframe src="https://ronandownes.github.io/apps/statistics/local-rainfall/" title="Local rainfall by weather station" width="100%" height="700" style="border:0;display:block;width:100%" loading="lazy"></iframe>
+<p><a href="https://ronandownes.github.io/apps/statistics/local-rainfall/">Open Local rainfall in Maths Apps</a></p>
+<details class="rain-reveal"><summary>Compare three stations on the same scale</summary>
 <p><label for="rain-county"><strong>Pick your county:</strong></label>
 <select id="rain-county"><option value="shannon">Clare</option><option value="gurteen">Tipperary</option><option value="finner">Donegal</option></select></p>
 <p id="recent-rain-label" aria-live="polite"></p>
 <figure class="rain-figure"><svg id="recent-rain-chart" viewBox="0 0 480 252" role="img" aria-labelledby="recent-chart-title recent-chart-desc"></svg></figure>
 <details class="rain-reveal"><summary>Read the chart as a table</summary><table class="rain-table"><caption>Monthly rainfall in millimetres</caption><thead><tr><th scope="col">Month</th><th scope="col">Rainfall (mm)</th></tr></thead><tbody id="rain-monthly-rows"></tbody></table></details>
 <p class="note">The chart uses the latest six complete months available for all three stations. Met Éireann publishes station totals after the month ends; the dates above show exactly what’s included. Change county to compare the same months on the same scale.</p>
+</details>
 <h4>What was the rainfall like across Ireland?</h4>
 <p>A station measures rainfall in one place. For Ireland as a whole, we need nationwide data. <a href="#ireland-rainfall-comparison">Try the Shannon versus Ireland example below</a>, which uses a separate six-month period where both series are available.</p>
 <details class="check"><summary>What does the computer do? What do we do?</summary><p>We’ll learn to add readings and work out an average by hand on a small example. For a large dataset, the computer can do those sums. We decide what to combine, check that the dates and units match, and explain what the result tells us.</p><p>Try asking: “What was the average rainfall last month at the five weather stations nearest our school?” Add the five readings in millimetres and divide by five. That describes those five stations, not all of Ireland.</p></details>
-<details class="check" id="weather-api"><summary>How does the book get the readings?</summary><p>An <strong>API</strong> is a way for one program to ask another program for information. For this chart, a scheduled job downloads Met Éireann’s published station files, checks which months are complete, and saves the values in a smaller data file. The book reads that file and draws the chart.</p></details>
+<details class="check" id="weather-api"><summary>How does the book get the readings?</summary><p>An <strong>API</strong> is a way for one program to ask another program for information. For the three-station comparison, a scheduled job downloads Met Éireann’s published station files, checks which months are complete, and saves the values in a smaller data file. The book reads that file and draws the chart.</p></details>
 <p class="note">Data © Met Éireann, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Monthly station files: <a href="https://clidata.met.ie/cli/climate_data/webdata/mly518.csv">Shannon</a>, <a href="https://clidata.met.ie/cli/climate_data/webdata/mly1475.csv">Gurteen</a> and <a href="https://clidata.met.ie/cli/climate_data/webdata/mly2075.csv">Finner</a>.</p>
 </section>
 <h3 id="ireland-rainfall-comparison">Rainfall: from Shannon to Ireland</h3>
