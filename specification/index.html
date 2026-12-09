@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Junior Cycle Mathematics learning outcomes, organised by strand."><title>Junior Cycle Mathematics · Learning Outcomes</title><link rel="icon" type="image/svg+xml" href="https://ronandownes.github.io/well-connected-mark.svg"><style>
+    :root {
+      color-scheme: light;
+      --ink: #171a18;
+      --muted: #46564c;
+      --green: #00633d;
+      --line: #cbd6cf;
+      --serif: "Latin Modern Roman", "STIX Two Text", Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { background: white; }
+    body { margin: 0; color: var(--ink); font: 1.14rem/1.53 var(--serif); }
+    a { color: var(--green); text-underline-offset: .17em; }
+    a:hover { text-decoration-thickness: .14em; }
+    :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+    [hidden] { display: none !important; }
+    .wrap { width: min(72rem, calc(100% - 2 * clamp(1.05rem, 5vw, 3.5rem))); margin-inline: auto; }
+    .skip { position: absolute; top: .4rem; left: .4rem; padding: .5rem; background: white; z-index: 4; }
+    .skip:not(:focus) { clip-path: inset(100%); }
+    .masthead { padding: clamp(1.7rem, 5vw, 3.9rem) 0 clamp(1.3rem, 3.1vw, 2.45rem); border-bottom: 1px solid var(--ink); }
+    .identity { display: flex; align-items: center; gap: .55em; margin: 0; font-size: clamp(1.1rem, 2.2vw, 1.54rem); }
+    .brand-mark { width: 1.42em; height: 1.42em; flex: none; }
+    h1, h2, h3 { margin: 0; line-height: 1.17; }
+    h1 { margin-top: .33em; font-size: clamp(2.08rem, 5.2vw, 3.72rem); letter-spacing: -.035em; text-wrap: balance; }
+    .spread { display: grid; grid-template-columns: minmax(15rem, 28%) minmax(0, 1fr); gap: clamp(1.6rem, 3.5vw, 3.1rem); align-items: start; }
+    .strand-index { position: sticky; top: 1.1rem; margin-top: 1.55rem; min-width: 0; font-family: var(--sans); --toggle-size: 2.2rem; }
+    .strand-index summary { cursor: pointer; list-style: none; }
+    .strand-index summary::-webkit-details-marker { display: none; }
+    #strand-menu > summary { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; color: var(--ink); border-radius: .2rem; }
+    .menu-icon { display: block; width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+    .index-tree, .index-list { padding: 0; margin: 0; list-style: none; }
+    .index-tree { margin-top: .2rem; padding: 0 .35rem .45rem .2rem; max-height: calc(100vh - 5.55rem); max-height: calc(100dvh - 5.55rem); overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+    .index-group > .index-list { margin: .05rem 0 .45rem .47rem; border-left: 1px solid var(--line); padding-left: .55rem; }
+    .index-branch { position: relative; }
+    .index-link { display: block; padding: .38rem .25rem; color: var(--green); text-decoration: none; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.38; border-radius: .16rem; }
+    .branch-link { margin-right: var(--toggle-size); min-height: var(--toggle-size); align-content: center; }
+    .index-numbered { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-content: center; align-items: baseline; column-gap: .47rem; }
+    .index-tree > li > .branch-link { font-size: 1rem; }
+    .index-link .code, .nav-number { color: var(--muted); font: inherit; font-size: .84em; font-variant-numeric: tabular-nums; }
+    .index-link:hover, .index-link:focus-visible { text-decoration: underline; }
+    .index-link[aria-current="location"] { color: #174e34; background: #e7f2eb; font-weight: 650; }
+    .index-group > summary { position: absolute; inset: 0 0 auto auto; width: var(--toggle-size); height: var(--toggle-size); display: grid; place-items: center; border-radius: .2rem; }
+    .index-group > summary:hover, .index-group > summary:focus-visible { background: #eff5f0; }
+    #strand-menu > summary:hover, #strand-menu > summary:focus-visible { background: #eff5f0; }
+    .index-tree :focus-visible { outline-offset: -2px; }
+    .index-link .source-equation { max-width: 100%; }
+    .index-link .source-equation svg { vertical-align: middle; }
+    main li[id], main .item-tail[id], main h4[id], main details.common { scroll-margin-top: 1.2rem; }
+    @media screen {
+      main li:target, main h4:target, main .item-tail:target { background: #edf5ef; outline: 2px solid #b4cdbd; outline-offset: .15rem; }
+    }
+    main { min-width: 0; }
+    .strand { padding: 2rem 0 1.65rem; scroll-margin-top: 1rem; }
+    .strand + .strand { border-top: 1px solid var(--ink); }
+    .strand-label { display: block; margin-bottom: .42rem; color: var(--green); font: 650 .84rem/1.4 var(--sans); }
+    h2 { font-size: clamp(1.68rem, 4vw, 2.55rem); letter-spacing: -.021em; }
+    .topic { margin-top: 1.35rem; padding-top: 1.06rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+    .topic h3 { display: flex; align-items: baseline; gap: .63em; font-size: clamp(1.25rem, 2.35vw, 1.55rem); }
+    .code { flex: none; color: var(--green); font: 625 .76em/1.3 var(--sans); }
+    .topic ul { max-width: 69ch; margin: .64rem 0 0; padding-left: 1.35rem; }
+    .topic li { padding-left: .1rem; }
+    .topic li + li { margin-top: .38rem; }
+    .topic li::marker { color: var(--muted); font-size: .88em; }
+    .math { font-variant-numeric: lining-nums; }
+    sup, sub { font-size: .72em; line-height: 0; }
+    .sources { margin: 1.35rem 0 0; font: .85rem/1.55 var(--sans); color: var(--muted); }
+    .credit { border-top: 1px solid var(--line); margin-bottom: 1.7rem; }
+    .credit p { margin: .9rem 2rem .9rem 0; max-width: 86ch; font: .84rem/1.55 var(--sans); color: var(--muted); }
+    .anchor { display: block; height: 0; scroll-margin-top: 1rem; }
+    #view { position: fixed; right: max(.45rem, env(safe-area-inset-right)); bottom: max(.45rem, env(safe-area-inset-bottom)); width: 44px; height: 44px; padding: .77rem; color: var(--green); background: white; border: 1px solid var(--line); border-radius: .3rem; cursor: pointer; z-index: 1; }
+    #view svg { display: block; width: 100%; height: 100%; }
+    #view[aria-pressed=true] .expand, #view[aria-pressed=false] .shrink { display: none; }
+    body.focus .wrap { width: min(82rem, calc(100% - 2rem)); }
+    :fullscreen { background: white; overflow: auto; }
+    @media (max-width: 51.99rem) {
+      .spread { display: block; }
+      .strand-index { position: static; top: 0; z-index: 2; margin: 0; background: white; border-bottom: 1px solid var(--line); --toggle-size: 2.75rem; }
+      .enhanced .strand-index { position: sticky; }
+      #strand-menu > summary { width: 2.75rem; height: 2.75rem; }
+      .index-tree { max-height: 56vh; max-height: 56dvh; padding-bottom: .35rem; }
+      .index-link { min-height: 2.75rem; align-content: center; }
+      .index-group > .index-list { padding-left: .45rem; margin-left: .4rem; }
+      .strand { padding-top: 1.5rem; }
+      main :is(.strand, .topic, .anchor, h3, li, h4, .item-tail, details.common)[id] { scroll-margin-top: 3.45rem; }
+      .credit p { margin-right: 2.8rem; }
+    }
+    @media (max-width: 34rem) {
+      h1 { font-size: clamp(1.52rem, 7.3vw, 2.45rem); }
+      h1 span { display: block; }
+    }
+    @page { size: A4; margin: 16mm 18mm; }
+    @media print {
+      body { font: 11pt/1.34 Georgia, serif; color: black; }
+      .wrap, body.focus .wrap { width: auto; margin: 0; }
+      .spread { display: block; }
+      .skip, .strand-index, #view { display: none !important; }
+      .masthead { padding: 0 0 4mm; }
+      .identity { font-size: 12pt; }
+      h1 { font-size: 23pt; }
+      h2 { font-size: 18pt; break-after: avoid; }
+      .strand { padding: 5mm 0 4mm; }
+      .strand-label, .code, .topic li::marker, a { color: black; }
+      .topic { margin-top: 3.5mm; padding-top: 2mm; }
+      .topic h3 { font-size: 13pt; break-after: avoid; }
+      .topic ul { max-width: none; margin-top: 1.6mm; }
+      .topic li { break-inside: avoid; }
+      .topic li + li { margin-top: 1mm; }
+      .sources, .credit p { font-size: 8pt; }
+      .sources { margin-top: 3mm; }
+      .credit { margin-bottom: 0; }
+    }
+
+    .column-heading { margin: 1.08rem 0 0; font-size: 1em; }
+    .common { margin-top: .9rem; }
+    .common summary { cursor: pointer; color: var(--green); width: fit-content; }
+    .common > ul { margin-top: .5em; }
+    .common li + li { margin-top: .3em; }
+    .topic .outcome-list > li::marker { content: "–  "; font-size: 1em; }
+    .subitems > li::marker { content: "•  "; }
+    .topic .subitems { margin: .35em 0; }
+    .topic h4 { font-size: 1em; margin: .7em 0 .1em; }
+    .topic p { margin: .6em 0 0; }
+    .source-note { max-width: 70ch; font-size: .91em; margin: .75em 0 .15em; }
+    .source-equation { display: inline-block; vertical-align: middle; max-width: 100%; }
+    .source-equation svg { display: block; max-width: 100%; height: auto; overflow: hidden; }
+    .math-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .item-tail { display: block; }
+    @media print {
+      .common > summary { color: black; }
+      .common::details-content { content-visibility: visible; display: block; }
+      .source-equation, .source-note { break-inside: avoid; }
+    }
+  
+.identity a{display:inline-flex;align-items:center;gap:.45em;font:650 .83em/1.3 var(--sans)}.book{margin:1rem 0 0;font: .9rem/1.4 var(--sans)}.outhead,.item{display:grid;grid-template-columns:3.3rem minmax(0,1fr);gap:.5rem}.outhead p,.item p{margin:0}.outhead strong,.letter{font:650 .85rem/1.6 var(--sans);color:var(--green)}.item{margin:.5rem 0 .45rem .8rem}.item.level2{margin-left:2rem}.topic h3.scigroup{margin:1.55rem 0 .78rem}.sciline{margin:.72rem 0}.lead,.back{display:block;color:var(--muted);font: .85rem/1.4 var(--sans)}.back{margin-top:1.4rem}.topic:target{outline:2px solid #b4cdbd;outline-offset:.25rem}
+</style></head>
+<body><a class="skip" href="#outcomes">Skip to learning outcomes</a><header id="contents" class="masthead wrap"><p class="identity"><a href="https://ronandownes.github.io/"><img class="brand-mark" alt="" src="https://ronandownes.github.io/well-connected-mark.svg">Home</a><span>Junior Cycle Mathematics</span></p><h1>Learning Outcomes</h1><p class="book"><a href="../">First Steps in Maths</a></p></header>
+<div class="spread wrap"><nav class="strand-index" aria-label="Learning outcomes by strand"><details id="strand-menu" open><summary aria-label="Contents" title="Contents"><svg class="menu-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary><ol class="index-tree"><li><a class="index-link" href="#unifying-strand">Unifying strand</a></li><li><a class="index-link" href="#number-strand">Number strand</a></li><li><a class="index-link" href="#geometry-and-trigonometry-strand">Geometry and trigonometry strand</a></li><li><a class="index-link" href="#algebra-and-functions-strand">Algebra and functions strand</a></li><li><a class="index-link" href="#statistics-and-probability-strand">Statistics and probability strand</a></li></ol></details></nav><main id="outcomes"><section class="strand" id="unifying-strand"><span class="strand-label">Strand 1</span><h2>Unifying strand</h2><p class="lead">Students should be able to:</p><article id="U.1" class="topic"><div class="outhead"><strong>U.1</strong><div><p>Building blocks. Recall and demonstrate understanding of the
+fundamental concepts and procedures that underpin each strand.</p></div></div></article>
+<article id="U.2" class="topic"><div class="outhead"><strong>U.2</strong><div><p>Building blocks. Apply the procedures associated with each strand
+accurately, effectively, and appropriately.</p></div></div></article>
+<article id="U.3" class="topic"><div class="outhead"><strong>U.3</strong><div><p>Building blocks. Recognise that equality is a relationship in which
+two mathematical expressions have the same value.</p></div></div></article>
+<article id="U.4" class="topic"><div class="outhead"><strong>U.4</strong><div><p>Representation. Represent a mathematical situation in a variety of
+different ways, including: numerically, algebraically, graphically,
+physically, in words; and to interpret, analyse, and compare such
+representations.</p></div></div></article>
+<article id="U.5" class="topic"><div class="outhead"><strong>U.5</strong><div><p>Connections. Make connections within and between strands.</p></div></div></article>
+<article id="U.6" class="topic"><div class="outhead"><strong>U.6</strong><div><p>Connections. Make connections between mathematics and the real
+world.</p></div></div></article>
+<article id="U.7" class="topic"><div class="outhead"><strong>U.7</strong><div><p>Problem solving. Make sense of a given problem, and if necessary
+mathematise a situation.</p></div></div></article>
+<article id="U.8" class="topic"><div class="outhead"><strong>U.8</strong><div><p>Problem solving. Apply their knowledge and skills to solve a problem,
+including decomposing it into manageable parts and/or simplifying it
+using appropriate assumptions.</p></div></div></article>
+<article id="U.9" class="topic"><div class="outhead"><strong>U.9</strong><div><p>Problem solving. Interpret their solution to a problem in terms of
+the original question.</p></div></div></article>
+<article id="U.10" class="topic"><div class="outhead"><strong>U.10</strong><div><p>Problem solving. Evaluate different possible solutions to a problem,
+including evaluating the reasonableness of the solutions, and exploring
+possible improvements and/or limitations of the solutions (if any).</p></div></div></article>
+<article id="U.11" class="topic"><div class="outhead"><strong>U.11</strong><div><p>Generalisation and proof. Generate general mathematical statements or
+conjectures based on specific instances.</p></div></div></article>
+<article id="U.12" class="topic"><div class="outhead"><strong>U.12</strong><div><p>Generalisation and proof. Generate and evaluate mathematical
+arguments and proofs.</p></div></div></article>
+<article id="U.13" class="topic"><div class="outhead"><strong>U.13</strong><div><p>Communication. Communicate mathematics effectively: justify their
+reasoning, interpret their results, explain their conclusions, and use
+the language and notation of mathematics to express mathematical ideas
+precisely.</p></div></div></article><a class="back" href="#contents">Back to contents ↑</a></section>
+<section class="strand" id="number-strand"><span class="strand-label">Strand 2</span><h2>Number strand</h2><p class="lead">Students should be able to:</p><article id="N.1" class="topic"><div class="outhead"><strong>N.1</strong><div><p>Investigate the representation of numbers and arithmetic operations
+so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>represent the operations of addition, subtraction, multiplication,
+and division in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℕ</mi><annotation encoding="application/x-tex">\mathbb{N}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℤ</mi><annotation encoding="application/x-tex">\mathbb{Z}</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℚ</mi><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math>
+using models including the number line, decomposition, and accumulating
+groups of equal size</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>perform the operations of addition, subtraction, multiplication, and
+division and understand the relationship between these operations and
+the properties: commutative, associative and distributive in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℕ</mi><annotation encoding="application/x-tex">\mathbb{N}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℤ</mi><annotation encoding="application/x-tex">\mathbb{Z}</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℚ</mi><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math>
+<strong>and in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℝ</mi><mo>\</mo><mi>ℚ</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}\setminus\mathbb{Q}</annotation></semantics></math>,
+including operating on surds</strong></p></div></div><div class="item level1"><span class="letter">c.</span><div><p>explore numbers written as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>a</mi><mi>b</mi></msup><annotation encoding="application/x-tex">a^b</annotation></semantics></math>
+(in index form) so that they can:</p></div></div><div class="item level2"><span class="letter">I.</span><div><p>flexibly translate between whole numbers and index representation of
+numbers</p></div></div><div class="item level2"><span class="letter">II.</span><div><p>use and apply generalisations such as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mi>p</mi></msup><msup><mi>a</mi><mi>q</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>p</mi><mo>+</mo><mi>q</mi></mrow></msup></mrow><annotation encoding="application/x-tex">a^pa^q=a^{p+q}</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msup><mi>a</mi><mi>p</mi></msup><msup><mi>a</mi><mi>q</mi></msup></mfrac><mo>=</mo><msup><mi>a</mi><mrow><mi>p</mi><mo>−</mo><mi>q</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\frac{a^p}{a^q}=a^{p-q}</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mi>p</mi></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>q</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>p</mi><mi>q</mi></mrow></msup></mrow><annotation encoding="application/x-tex">(a^p)^q=a^{pq}</annotation></semantics></math>;
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>=</mo><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">n^{1/2}=\sqrt{n}</annotation></semantics></math>,
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">a\in\mathbb{Z}</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi><mo>,</mo><mi>p</mi><mo>−</mo><mi>q</mi><mo>,</mo><msqrt><mi>n</mi></msqrt><mo>∈</mo><mi>ℕ</mi></mrow><annotation encoding="application/x-tex">p,q,p-q,\sqrt n\in\mathbb{N}</annotation></semantics></math>;
+<strong>and for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><msqrt><mi>n</mi></msqrt><mo>∈</mo><mi>ℝ</mi></mrow><annotation encoding="application/x-tex">a,b,\sqrt n\in\mathbb{R}</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi><mo>∈</mo><mi>ℚ</mi></mrow><annotation encoding="application/x-tex">p,q\in\mathbb{Q}</annotation></semantics></math></strong></p></div></div><div class="item level2"><span class="letter">III.</span><div><p><strong>use and apply generalisations such as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a^0=1</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mrow><mi>p</mi><mi>/</mi><mi>q</mi></mrow></msup><mo>=</mo><mroot><msup><mi>a</mi><mi>p</mi></msup><mi>q</mi></mroot><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mroot><mi>a</mi><mi>q</mi></mroot><mo stretchy="true" form="postfix">)</mo></mrow><mi>p</mi></msup></mrow><annotation encoding="application/x-tex">a^{p/q}=\sqrt[q]{a^p}=(\sqrt[q]{a})^p</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mrow><mi>−</mi><mi>r</mi></mrow></msup><mo>=</mo><mfrac><mn>1</mn><msup><mi>a</mi><mi>r</mi></msup></mfrac></mrow><annotation encoding="application/x-tex">a^{-r}=\frac{1}{a^r}</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>r</mi></msup><mo>=</mo><msup><mi>a</mi><mi>r</mi></msup><msup><mi>b</mi><mi>r</mi></msup></mrow><annotation encoding="application/x-tex">(ab)^r=a^rb^r</annotation></semantics></math>;
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>a</mi><mi>b</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>r</mi></msup><mo>=</mo><mfrac><msup><mi>a</mi><mi>r</mi></msup><msup><mi>b</mi><mi>r</mi></msup></mfrac></mrow><annotation encoding="application/x-tex">(\frac ab)^r=\frac{a^r}{b^r}</annotation></semantics></math>,
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>∈</mo><mi>ℝ</mi></mrow><annotation encoding="application/x-tex">a,b\in\mathbb{R}</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">p,q\in\mathbb{Z}</annotation></semantics></math>;
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>∈</mo><mi>ℚ</mi></mrow><annotation encoding="application/x-tex">r\in\mathbb{Q}</annotation></semantics></math></strong></p></div></div><div class="item level2"><span class="letter">IV.</span><div><p>generalise numerical relationships involving operations involving
+numbers written in index form</p></div></div><div class="item level2"><span class="letter">V.</span><div><p>correctly use the order of arithmetic and index operations including
+the use of brackets</p></div></div><div class="item level1"><span class="letter">d.</span><div><p>calculate and interpret factors (including the highest common
+factor), multiples (including the lowest common multiple), and prime
+numbers</p></div></div><div class="item level1"><span class="letter">e.</span><div><p>present numerical answers to the degree of accuracy specified, for
+example, correct to the nearest hundred, to two decimal places, or to
+three significant figures</p></div></div><div class="item level1"><span class="letter">f.</span><div><p>convert the number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+in decimal form to the form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>×</mo><msup><mn>10</mn><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">a\times10^n</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>a</mi><mo>&lt;</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">1\le a&lt;10</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">n\in\mathbb{Z}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>∈</mo><mi>ℚ</mi></mrow><annotation encoding="application/x-tex">p\in\mathbb{Q}</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p\ge1</annotation></semantics></math>
+<strong>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>p</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;p&lt;1</annotation></semantics></math></strong></p></div></div></article>
+<article id="N.2" class="topic"><div class="outhead"><strong>N.2</strong><div><p>Investigate equivalent representations of rational numbers so that
+they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>flexibly convert between fractions, decimals, and percentages</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>use and understand ratio and proportion</p></div></div><div class="item level1"><span class="letter">c.</span><div><p>solve money-related problems including those involving bills, VAT,
+profit or loss, % profit or loss (on the cost price), cost price,
+selling price, compound interest for not more than 3 years, income tax
+(standard rate only), net pay (including other deductions of specified
+amounts), value for money calculations and judgements, <strong>mark up
+(profit as a % of cost price), margin (profit as a % of selling price),
+compound interest, income tax and net pay (including other
+deductions)</strong></p></div></div></article>
+<article id="N.3" class="topic"><div class="outhead"><strong>N.3</strong><div><p>Investigate situations involving proportionality so that they
+can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>use absolute and relative comparison where appropriate</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>solve problems involving proportionality including those involving
+currency conversion and those involving average speed, distance, and
+time</p></div></div></article>
+<article id="N.4" class="topic"><div class="outhead"><strong>N.4</strong><div><p>Analyse numerical patterns in different ways, including making out
+tables and graphs, and continue such patterns.</p></div></div></article>
+<article id="N.5" class="topic"><div class="outhead"><strong>N.5</strong><div><p>Explore the concept of a set so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>understand the concept of a set as a well-defined collection of
+elements, and that set equality is a relationship where two sets have
+the same elements</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>define sets by listing their elements, if finite (including in a
+2-set or <strong>3-set</strong> Venn diagram), or by generating rules
+that define them</p></div></div><div class="item level1"><span class="letter">c.</span><div><p>use and understand suitable set notation and terminology, including
+null set,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>⌀</mi><annotation encoding="application/x-tex">\varnothing</annotation></semantics></math>,
+subset,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>⊆</mo><annotation encoding="application/x-tex">\subseteq</annotation></semantics></math>,
+complement, element,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>∈</mo><annotation encoding="application/x-tex">\in</annotation></semantics></math>,
+universal set, cardinal number, #, intersection,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>∩</mi><annotation encoding="application/x-tex">\cap</annotation></semantics></math>,
+union,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>∪</mi><annotation encoding="application/x-tex">\cup</annotation></semantics></math>,
+set difference,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>\</mi><annotation encoding="application/x-tex">\setminus</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℕ</mi><annotation encoding="application/x-tex">\mathbb{N}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℤ</mi><annotation encoding="application/x-tex">\mathbb{Z}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℚ</mi><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℝ</mi><mo>\</mo><mi>ℚ</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}\setminus\mathbb{Q}</annotation></semantics></math></p></div></div><div class="item level1"><span class="letter">d.</span><div><p>perform the operations of intersection and union on 2 sets
+<strong>and on 3 sets</strong>, set difference, and complement,
+including the use of brackets to define the order of operations</p></div></div><div class="item level1"><span class="letter">e.</span><div><p><strong>investigate whether the set operations of intersection,
+union, and difference are commutative and/or associative</strong></p></div></div></article><a class="back" href="#contents">Back to contents ↑</a></section>
+<section class="strand" id="geometry-and-trigonometry-strand"><span class="strand-label">Strand 3</span><h2>Geometry and trigonometry strand</h2><p class="lead">Students should be able to:</p><article id="GT.1" class="topic"><div class="outhead"><strong>GT.1</strong><div><p>Calculate, interpret, and apply units of measure and time.</p></div></div></article>
+<article id="GT.2" class="topic"><div class="outhead"><strong>GT.2</strong><div><p>Investigate 2D shapes and 3D solids so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>draw and interpret scaled diagrams</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>draw and interpret nets of rectangular solids, <strong>prisms
+(polygonal bases), cylinders</strong></p></div></div><div class="item level1"><span class="letter">c.</span><div><p>find the perimeter and area of plane figures made from combinations
+of discs, triangles, and rectangles, including relevant operations
+involving pi</p></div></div><div class="item level1"><span class="letter">d.</span><div><p>find the volume of rectangular solids, <strong>cylinders,
+</strong>triangular-based prisms, spheres****, and combinations of
+these, including relevant operations involving pi</p></div></div><div class="item level1"><span class="letter">e.</span><div><p>find the surface area and <strong>curved surface area (as
+appropriate)</strong> of rectangular solids, <strong>cylinders,
+</strong>triangular-based prisms, spheres****, and combinations of
+these</p></div></div></article>
+<article id="GT.3" class="topic"><div class="outhead"><strong>GT.3</strong><div><p>Investigate the concept of proof through their engagement with
+geometry so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>perform constructions 1 to 15 in Geometry for Post-Primary School
+Mathematics (<strong>constructions 3 and 7 at HL only</strong>)</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>recall and use the concepts, axioms, theorems, corollaries and
+converses, specified in Geometry for Post-Primary School Mathematics
+(section 9 for OL <strong>and section 10 for HL</strong>)</p></div></div><div class="item level2"><span class="letter">I.</span><div><p>axioms 1, 2, 3, 4 and 5</p></div></div><div class="item level2"><span class="letter">II.</span><div><p>theorems 1, 2, 3, 4, 5, 6, 9, 10, 13, 14, 15 and <strong>11, 12,
+19</strong>, and appropriate converses, including relevant operations
+involving square roots</p></div></div><div class="item level2"><span class="letter">III.</span><div><p>corollaries 3, 4 and <strong>1, 2, 5</strong> and appropriate
+converses</p></div></div><div class="item level1"><span class="letter">c.</span><div><p>use <strong>and explain</strong> the terms: theorem, proof, axiom,
+corollary, converse, and implies</p></div></div><div class="item level1"><span class="letter">d.</span><div><p>create and evaluate proofs of geometrical propositions</p></div></div><div class="item level1"><span class="letter">e.</span><div><p>display understanding of the proofs of theorems 1, 2, 3, 4, 5, 6, 9,
+10, 14, 15, <strong>and 13, 19</strong>; and of corollaries 3, 4, and
+<strong>1, 2, 5</strong> (full formal proofs are not examinable)</p></div></div></article>
+<article id="GT.4" class="topic"><div class="outhead"><strong>GT.4</strong><div><p>Evaluate and use trigonometric ratios (sin, cos, and tan, defined in
+terms of right-angled triangles) and their inverses, involving angles
+between
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>0</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">0^\circ</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>90</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">90^\circ</annotation></semantics></math>
+at integer values <strong>and in decimal form</strong>.</p></div></div></article>
+<article id="GT.5" class="topic"><div class="outhead"><strong>GT.5</strong><div><p>Investigate properties of points, lines and line segments in the
+co-ordinate plane so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>find and interpret: distance, midpoint, slope, point of intersection,
+and slopes of parallel <strong>and perpendicular</strong> lines</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>draw graphs of line segments and interpret such graphs in context,
+including discussing the rate of change (slope) and the y intercept</p></div></div><div class="item level1"><span class="letter">c.</span><div><p>find and interpret the equation of a line in the form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">y=mx+c</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>−</mo><msub><mi>y</mi><mn>1</mn></msub><mo>=</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y-y_1=m(x-x_1)</annotation></semantics></math>;
+<strong>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax+by+c=0</annotation></semantics></math></strong>
+(for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>c</mi><mo>,</mo><mi>m</mi><mo>,</mo><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><msub><mi>y</mi><mn>1</mn></msub><mo>∈</mo><mi>ℚ</mi></mrow><annotation encoding="application/x-tex">a,b,c,m,x_1,y_1\in\mathbb{Q}</annotation></semantics></math>);
+including finding the slope, the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+intercept, and other points on the line</p></div></div></article>
+<article id="GT.6" class="topic"><div class="outhead"><strong>GT.6</strong><div><p>Investigate transformations of simple objects so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>recognise and draw the image of points and objects under translation,
+central symmetry, axial symmetry, and rotation</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>draw the axes of symmetry in shapes</p></div></div></article><a class="back" href="#contents">Back to contents ↑</a></section>
+<section class="strand" id="algebra-and-functions-strand"><span class="strand-label">Strand 4</span><h2>Algebra and functions strand</h2><p class="lead">Students should be able to:</p><article id="AF.1" class="topic"><div class="outhead"><strong>AF.1</strong><div><p>Investigate patterns and relationships (linear, quadratic, doubling
+and tripling) in number, spatial patterns and real-world phenomena
+involving change so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>represent these patterns and relationships in tables and graphs</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>generate a generalised expression for linear <strong>and
+quadratic</strong> patterns in words and algebraic expressions and
+fluently convert between each representation</p></div></div><div class="item level1"><span class="letter">c.</span><div><p>categorise patterns as linear, non-linear, <strong>quadratic, and
+exponential (doubling and tripling)</strong> using their defining
+characteristics as they appear in the different representations</p></div></div></article>
+<article id="AF.2" class="topic"><div class="outhead"><strong>AF.2</strong><div><p>Investigate situations in which letters stand for quantities that are
+variable so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>generate and interpret expressions in which letters stand for
+numbers</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>find the value of expressions given the value of the variables</p></div></div><div class="item level1"><span class="letter">c.</span><div><p>use the concept of equality to generate and interpret equations</p></div></div></article>
+<article id="AF.3" class="topic"><div class="outhead"><strong>AF.3</strong><div><p>Apply the properties of arithmetic operations and factorisation to
+generate equivalent expressions so that they can develop and use
+appropriate strategies to:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>add, subtract and simplify</p></div></div><div class="item level2"><span class="letter">I.</span><div><p>linear expressions in one or more variables with coefficients in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℚ</mi><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math></p></div></div><div class="item level2"><span class="letter">II.</span><div><p>quadratic expressions in one variable with coefficients in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℤ</mi><annotation encoding="application/x-tex">\mathbb{Z}</annotation></semantics></math></p></div></div><div class="item level2"><span class="letter">III.</span><div><p><strong>expressions of the form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mi>a</mi><mrow><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow></mfrac><annotation encoding="application/x-tex">\frac{a}{bx+c}</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>c</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">a,b,c\in\mathbb{Z}</annotation></semantics></math></strong></p></div></div><div class="item level1"><span class="letter">b.</span><div><p>multiply expressions of the form</p></div></div><div class="item level2"><span class="letter">I.</span><div><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mi>y</mi><mo>+</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">a(bx+cy+d)</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>c</mi><mi>x</mi><mo>+</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">a(bx^2+cx+d)</annotation></semantics></math>;
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>c</mi><mi>x</mi><mo>+</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">ax(bx^2+cx+d)</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>c</mi><mo>,</mo><mi>d</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">a,b,c,d\in\mathbb{Z}</annotation></semantics></math></p></div></div><div class="item level2"><span class="letter">II.</span><div><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mi>x</mi><mo>+</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(ax+b)(cx+d)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>d</mi><mi>x</mi><mo>+</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(ax+b)(cx^2+dx+e)</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>c</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>e</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">a,b,c,d,e\in\mathbb{Z}</annotation></semantics></math></p></div></div><div class="item level1"><span class="letter">c.</span><div><p>divide quadratic <strong>and cubic expressions</strong> by linear
+expressions, where all coefficients are integers and there is no
+remainder</p></div></div><div class="item level1"><span class="letter">d.</span><div><p>flexibly convert between the factorised and expanded forms of
+algebraic expressions of the form:</p></div></div><div class="item level2"><span class="letter">I.</span><div><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">axy</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">a\in\mathbb{Z}</annotation></semantics></math></p></div></div><div class="item level2"><span class="letter">II.</span><div><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mi>y</mi><mo>+</mo><mi>b</mi><mi>y</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">axy+byz</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">a,b\in\mathbb{Z}</annotation></semantics></math></p></div></div><div class="item level2"><span class="letter">III.</span><div><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>x</mi><mo>−</mo><mi>t</mi><mi>y</mi><mo>+</mo><mi>t</mi><mi>x</mi><mo>−</mo><mi>s</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">sx-ty+tx-sy</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>,</mo><mi>t</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">s,t\in\mathbb{Z}</annotation></semantics></math></p></div></div><div class="item level2"><span class="letter">IV.</span><div><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">dx^2+bx</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">x^2+bx+c</annotation></semantics></math>;
+<strong>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">ax^2+bx+c</annotation></semantics></math></strong>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>,</mo><mi>c</mi><mo>,</mo><mi>d</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">b,c,d\in\mathbb{Z}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>ℕ</mi></mrow><annotation encoding="application/x-tex">a\in\mathbb{N}</annotation></semantics></math></p></div></div><div class="item level2"><span class="letter">V.</span><div><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^2-a^2</annotation></semantics></math>
+<strong>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^2x^2-b^2y^2</annotation></semantics></math></strong>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">a,b\in\mathbb{Z}</annotation></semantics></math></p></div></div></article>
+<article id="AF.4" class="topic"><div class="outhead"><strong>AF.4</strong><div><p>Select and use suitable strategies (graphic, numeric, algebraic,
+trial and improvement, working backwards) for finding solutions to:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>linear equations in one variable with coefficients in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℚ</mi><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math>
+and solutions in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℤ</mi><annotation encoding="application/x-tex">\mathbb{Z}</annotation></semantics></math>
+or in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℚ</mi><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math></p></div></div><div class="item level1"><span class="letter">b.</span><div><p>quadratic equations in one variable with coefficients and solutions
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℤ</mi><annotation encoding="application/x-tex">\mathbb{Z}</annotation></semantics></math>
+or coefficients in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℚ</mi><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math>
+and solutions in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math></p></div></div><div class="item level1"><span class="letter">c.</span><div><p>simultaneous linear equations in two variables with coefficients and
+solutions in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℤ</mi><annotation encoding="application/x-tex">\mathbb{Z}</annotation></semantics></math>
+or in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℚ</mi><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math></p></div></div><div class="item level1"><span class="letter">d.</span><div><p>linear inequalities in one variable of the form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&lt;</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">g(x)&lt;k</annotation></semantics></math>,
+and graph the solution sets on the number line for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>ℕ</mi><mo>,</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">x\in\mathbb{N},\mathbb{Z}</annotation></semantics></math>,
+<strong>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math></strong></p></div></div></article>
+<article id="AF.5" class="topic"><div class="outhead"><strong>AF.5</strong><div><p><strong>Generate quadratic equations given integer
+roots.</strong></p></div></div></article>
+<article id="AF.6" class="topic"><div class="outhead"><strong>AF.6</strong><div><p><strong>Apply the relationship between operations and an
+understanding of the order of operations including brackets and
+exponents to change the subject of a formula.</strong></p></div></div></article>
+<article id="AF.7" class="topic"><div class="outhead"><strong>AF.7</strong><div><p>Investigate functions so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>demonstrate understanding of the concept of a function</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>represent and interpret functions in different ways—graphically (for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>ℕ</mi><mo>,</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">x\in\mathbb{N},\mathbb{Z}</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math>,
+[continuous functions only], as appropriate), diagrammatically, in
+words, and algebraically—using the language and notation of functions
+(domain, range, co-domain,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">f(x)=</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>:</mo><mi>x</mi><mo>↦</mo></mrow><annotation encoding="application/x-tex">f:x\mapsto</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">y=</annotation></semantics></math>)
+(drawing the graph of a function given its algebraic expression is
+limited to linear and quadratic functions at OL)</p></div></div><div class="item level1"><span class="letter">c.</span><div><p>use graphical methods to find and interpret approximate solutions of
+equations such as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x)=g(x)</annotation></semantics></math>
+<strong>and approximate solution sets of inequalities such as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&lt;</mo><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x)&lt;g(x)</annotation></semantics></math></strong></p></div></div><div class="item level1"><span class="letter">d.</span><div><p>make connections between the shape of a graph and the story of a
+phenomenon, including identifying and interpreting maximum and minimum
+points</p></div></div></article><a class="back" href="#contents">Back to contents ↑</a></section>
+<section class="strand" id="statistics-and-probability-strand"><span class="strand-label">Strand 5</span><h2>Statistics and probability strand</h2><p class="lead">Students should be able to:</p><article id="SP.1" class="topic"><div class="outhead"><strong>SP.1</strong><div><p>Investigate the outcomes of experiments so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>generate a sample space for an experiment in a systematic way,
+including tree diagrams for successive events and two-way tables for
+independent events</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>use the fundamental principle of counting to solve authentic
+problems</p></div></div></article>
+<article id="SP.2" class="topic"><div class="outhead"><strong>SP.2</strong><div><p>Investigate random events so that they can:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>demonstrate understanding that probability is a measure on a scale of
+0–1 of how likely an event (including an everyday event) is to occur</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>use the principle that, in the case of equally likely outcomes, the
+probability of an event is given by the number of outcomes of interest
+divided by the total number of outcomes</p></div></div><div class="item level1"><span class="letter">c.</span><div><p>use relative frequency as an estimate of the probability of an event,
+given experimental data, and recognise that increasing the number of
+times an experiment is repeated generally leads to progressively better
+estimates of its theoretical probability</p></div></div></article>
+<article id="SP.3" class="topic"><div class="outhead"><strong>SP.3</strong><div><p>Carry out a statistical investigation which includes the ability
+to:</p></div></div><div class="item level1"><span class="letter">a.</span><div><p>generate a statistical question</p></div></div><div class="item level1"><span class="letter">b.</span><div><p>plan and implement a method to generate and/or source unbiased,
+representative data, and present this data in a frequency table</p></div></div><div class="item level1"><span class="letter">c.</span><div><p>classify data (categorical, numerical)</p></div></div><div class="item level1"><span class="letter">d.</span><div><p>select, draw and interpret appropriate graphical displays of
+univariate data, including pie charts, bar charts, line plots,
+histograms (equal intervals), ordered stem and leaf plots, <strong>and
+ordered back-to-back stem and leaf plots</strong></p></div></div><div class="item level1"><span class="letter">e.</span><div><p>select, calculate and interpret appropriate summary statistics to
+describe aspects of univariate data. Central tendency: mean
+<strong>(including of a grouped frequency distribution)</strong>,
+median, mode. Variability: range</p></div></div><div class="item level1"><span class="letter">f.</span><div><p>evaluate the effectiveness of different graphical displays in
+representing data</p></div></div><div class="item level1"><span class="letter">g.</span><div><p>discuss misconceptions and misuses of statistics</p></div></div><div class="item level1"><span class="letter">h.</span><div><p>discuss the assumptions and limitations of conclusions drawn from
+sample data or graphical/numerical summaries of data</p></div></div></article><a class="back" href="#contents">Back to contents ↑</a></section></main></div>
+<footer class="credit wrap"><p>Independent learning-outcomes reference. Outcomes reproduced from Ronan Downes’s existing <a href="https://ronandownes.github.io/lojcmaths/">Junior Cycle Mathematics outcome transcription</a>. <a href="https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/">Official NCCA curriculum source</a>.</p></footer></body></html>
