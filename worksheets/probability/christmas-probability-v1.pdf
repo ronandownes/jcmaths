@@ -1,0 +1,600 @@
+%PDF-1.4
+% ASCII
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 7900 >>
+stream
+0 g BT /F2 10 Tf 1 0 0 1 40 811.89 Tm (FIRST YEAR MATHEMATICS  /  CHRISTMAS PROBABILITY) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 478.98 811.89 Tm (V1  |  1 / 6) Tj ET
+0.75 G 0.6 w 40 801.89 m 555.28 801.89 l S
+0 g BT /F2 25 Tf 1 0 0 1 40 768.89 Tm (Pick a Christmas card) Tj ET
+0 g BT /F1 11 Tf 1 0 0 1 40 745.89 Tm (One card is picked at random. Every card has the same chance.) Tj ET
+0 g BT /F2 9 Tf 1 0 0 1 40 716.89 Tm (WORD WALL) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 40 695.89 Tm (experiment   /   outcome   /   random   /   probability   /   equally likely) Tj ET
+0.75 G 0.6 w 40 683.89 m 555.28 683.89 l S
+0 g BT /F1 11 Tf 1 0 0 1 40 660.89 Tm (Name: ______________________________) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 521.08 660.89 Tm (SP.2\(b\)) Tj ET
+0.75 G 0.6 w 40 35.89 m 555.28 35.89 l S
+0 g BT /F1 9 Tf 1 0 0 1 40 19.89 Tm (Christmas Probability  |  V1) Tj ET
+0 g BT /F1 9 Tf 1 0 0 1 526.75 19.89 Tm (1 / 6) Tj ET
+q 0.46 0 0 0.46 50 640.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 g BT /F1 11 Tf 1 0 0 1 65 636.89 Tm (Candy cane) Tj ET
+q 0.46 0 0 0.46 172 640.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 g BT /F1 11 Tf 1 0 0 1 190 636.89 Tm (Christmas tree) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 608.89 Tm (1.) Tj ET
+q 0.75 0 0 0.75 96.5 569.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 130.5 569.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 164.5 569.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 198.5 569.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 232.5 569.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 g BT /F1 11.5 Tf 1 0 0 1 62 528.89 Tm (\(a\) P\(candy cane\) =) Tj ET
+0 G 0.65 w 62 507.89 m 152 507.89 l S
+0 g BT /F1 11.5 Tf 1 0 0 1 62 498.89 Tm (\(b\) P\(not candy cane\) =) Tj ET
+0 G 0.65 w 62 477.89 m 152 477.89 l S
+0 g BT /F2 13 Tf 1 0 0 1 305 608.89 Tm (2.) Tj ET
+q 0.75 0 0 0.75 344.5 569.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 378.5 569.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 412.5 569.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 446.5 569.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 480.5 569.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 514.5 569.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 g BT /F1 11.5 Tf 1 0 0 1 327 528.89 Tm (\(a\) P\(candy cane\) =) Tj ET
+0 G 0.65 w 327 507.89 m 417 507.89 l S
+0 g BT /F1 11.5 Tf 1 0 0 1 327 498.89 Tm (\(b\) P\(not candy cane\) =) Tj ET
+0 G 0.65 w 327 477.89 m 417 477.89 l S
+0 g BT /F2 13 Tf 1 0 0 1 40 461.89 Tm (3.) Tj ET
+q 0.75 0 0 0.75 63.79 422.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 97.36 422.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 130.93 422.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 164.5 422.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 198.07 422.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 231.64 422.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 265.21 422.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 g BT /F1 11.5 Tf 1 0 0 1 62 381.89 Tm (\(a\) P\(candy cane\) =) Tj ET
+0 G 0.65 w 62 360.89 m 152 360.89 l S
+0 g BT /F1 11.5 Tf 1 0 0 1 62 351.89 Tm (\(b\) P\(not candy cane\) =) Tj ET
+0 G 0.65 w 62 330.89 m 152 330.89 l S
+0 g BT /F2 13 Tf 1 0 0 1 305 461.89 Tm (4.) Tj ET
+q 0.75 0 0 0.75 326.69 422.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 356.06 422.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 385.44 422.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 414.81 422.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 444.19 422.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 473.56 422.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.75 0 0 0.75 502.94 422.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.75 0 0 0.75 532.31 422.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 g BT /F1 11.5 Tf 1 0 0 1 327 381.89 Tm (\(a\) P\(candy cane\) =) Tj ET
+0 G 0.65 w 327 360.89 m 417 360.89 l S
+0 g BT /F1 11.5 Tf 1 0 0 1 327 351.89 Tm (\(b\) P\(not candy cane\) =) Tj ET
+0 G 0.65 w 327 330.89 m 417 330.89 l S
+0 g BT /F2 13 Tf 1 0 0 1 40 298.89 Tm (5.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 298.89 Tm (Complete the sentences.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 273.89 Tm (An outcome is one possible ____________________ .) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 245.89 Tm (If every card has the same chance, they are equally ____________ .) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 205.89 Tm (6.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 205.89 Tm (Cross out the wrong word.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 176.89 Tm (If a card is not a candy cane, it must be a tree / candy cane.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 146.89 Tm (P\(candy cane\) + P\(not candy cane\) =  0  /  1  /  2) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 99.89 Tm (Explain why: __________________________________________________) Tj ET
+0 G 0.65 w 63 71.89 m 533 71.89 l S
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3799 >>
+stream
+0 g BT /F2 10 Tf 1 0 0 1 40 811.89 Tm (FIRST YEAR MATHEMATICS  /  CHRISTMAS PROBABILITY) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 478.98 811.89 Tm (V1  |  2 / 6) Tj ET
+0.75 G 0.6 w 40 801.89 m 555.28 801.89 l S
+0 g BT /F2 25 Tf 1 0 0 1 40 768.89 Tm (Can this be a probability?) Tj ET
+0 g BT /F1 11 Tf 1 0 0 1 40 745.89 Tm (A probability is a number from 0 to 1, inclusive.) Tj ET
+0 g BT /F2 9 Tf 1 0 0 1 40 716.89 Tm (WORD WALL) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 40 695.89 Tm (impossible   /   certain   /   proper fraction   /   improper fraction   /   percentage) Tj ET
+0.75 G 0.6 w 40 683.89 m 555.28 683.89 l S
+0 g BT /F1 11 Tf 1 0 0 1 40 660.89 Tm (Name: ______________________________) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 521.08 660.89 Tm (SP.2\(a\)) Tj ET
+0.75 G 0.6 w 40 35.89 m 555.28 35.89 l S
+0 g BT /F1 9 Tf 1 0 0 1 40 19.89 Tm (Christmas Probability  |  V1) Tj ET
+0 g BT /F1 9 Tf 1 0 0 1 526.75 19.89 Tm (2 / 6) Tj ET
+0 G 1.1 w 50 611.89 m 545.28 611.89 l S
+0 G 0.8 w 50 618.89 m 50 604.89 l S
+0 g BT /F2 12 Tf 1 0 0 1 46.82 586.89 Tm (0) Tj ET
+0 G 0.8 w 173.82 618.89 m 173.82 604.89 l S
+0 g BT /F2 12 Tf 1 0 0 1 164.28 586.89 Tm (1/4) Tj ET
+0 G 0.8 w 297.64 618.89 m 297.64 604.89 l S
+0 g BT /F2 12 Tf 1 0 0 1 288.1 586.89 Tm (1/2) Tj ET
+0 G 0.8 w 421.46 618.89 m 421.46 604.89 l S
+0 g BT /F2 12 Tf 1 0 0 1 411.92 586.89 Tm (3/4) Tj ET
+0 G 0.8 w 545.28 618.89 m 545.28 604.89 l S
+0 g BT /F2 12 Tf 1 0 0 1 542.1 586.89 Tm (1) Tj ET
+0 g BT /F1 11 Tf 1 0 0 1 50 565.89 Tm (Impossible) Tj ET
+0 g BT /F1 11 Tf 1 0 0 1 264.14 565.89 Tm (Even chance) Tj ET
+0 g BT /F1 11 Tf 1 0 0 1 507.66 565.89 Tm (Certain) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 529.89 Tm (1.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 529.89 Tm (Circle all possible probabilities.) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 63 497.89 Tm (-1/2) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 145 497.89 Tm (4) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 227 497.89 Tm (2/3) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 309 497.89 Tm (72%) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 391 497.89 Tm (5/4) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 473 497.89 Tm (0) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 63 466.89 Tm (1) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 145 466.89 Tm (100%) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 227 466.89 Tm (-10%) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 309 466.89 Tm (3/3) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 391 466.89 Tm (1.2) Tj ET
+0 g BT /F1 15 Tf 1 0 0 1 473 466.89 Tm (0.25) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 417.89 Tm (2.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 417.89 Tm (Write as a fraction.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 391.89 Tm (25% = __________      50% = __________      75% = __________) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 356.89 Tm (3.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 356.89 Tm (Write as a percentage.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 330.89 Tm (1/4 = __________       1/2 = __________       3/4 = __________) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 295.89 Tm (4.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 295.89 Tm (Cross out the wrong word.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 270.89 Tm (2/3 is a proper / improper fraction.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 246.89 Tm (5/4 is less / greater than 1.) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 205.89 Tm (5.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 205.89 Tm (Place 10%, 40% and 90% on the probability scale.) Tj ET
+0 G 1 w 65 171.89 m 530.28 171.89 l S
+0 G 0.6 w 65 178.89 m 65 164.89 l S
+0 g BT /F1 12 Tf 1 0 0 1 61.82 146.89 Tm (0) Tj ET
+0 G 0.6 w 297.64 178.89 m 297.64 164.89 l S
+0 g BT /F1 12 Tf 1 0 0 1 288.1 146.89 Tm (1/2) Tj ET
+0 G 0.6 w 530.28 178.89 m 530.28 164.89 l S
+0 g BT /F1 12 Tf 1 0 0 1 527.1 146.89 Tm (1) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 110.89 Tm (6.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 110.89 Tm (Finish the sentence.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 85.89 Tm (A probability of 4 is impossible because __________________________) Tj ET
+0 G 0.65 w 63 59.89 m 533 59.89 l S
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 6615 >>
+stream
+0 g BT /F2 10 Tf 1 0 0 1 40 811.89 Tm (FIRST YEAR MATHEMATICS  /  CHRISTMAS PROBABILITY) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 478.98 811.89 Tm (V1  |  3 / 6) Tj ET
+0.75 G 0.6 w 40 801.89 m 555.28 801.89 l S
+0 g BT /F2 25 Tf 1 0 0 1 40 768.89 Tm (More than two outcomes) Tj ET
+0 g BT /F1 11 Tf 1 0 0 1 40 745.89 Tm (Pick one card at random from each collection.) Tj ET
+0 g BT /F2 9 Tf 1 0 0 1 40 716.89 Tm (WORD WALL) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 40 695.89 Tm (event   /   complement   /   favourable   /   total   /   equally likely) Tj ET
+0.75 G 0.6 w 40 683.89 m 555.28 683.89 l S
+0 g BT /F1 11 Tf 1 0 0 1 40 660.89 Tm (Name: ______________________________) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 494.88 660.89 Tm (SP.2\(a\), \(b\)) Tj ET
+0.75 G 0.6 w 40 35.89 m 555.28 35.89 l S
+0 g BT /F1 9 Tf 1 0 0 1 40 19.89 Tm (Christmas Probability  |  V1) Tj ET
+0 g BT /F1 9 Tf 1 0 0 1 526.75 19.89 Tm (3 / 6) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 621.89 Tm (1.) Tj ET
+q 0.82 0 0 0.82 178 585.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.82 0 0 0.82 212 585.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.82 0 0 0.82 246 585.89 cm 0 G .9 w 1 j
+0 16 m -4.11 5.66 l -15.22 4.94 l -6.66 -2.16 l -9.4 -12.94 l 0 -7 l 9.4 -12.94 l 6.66 -2.16 l 15.22 4.94 l 4.11 5.66 l h S
+Q
+q 0.82 0 0 0.82 280 585.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.82 0 0 0.82 314 585.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.82 0 0 0.82 348 585.89 cm 0 G .9 w 1 j
+0 16 m -4.11 5.66 l -15.22 4.94 l -6.66 -2.16 l -9.4 -12.94 l 0 -7 l 9.4 -12.94 l 6.66 -2.16 l 15.22 4.94 l 4.11 5.66 l h S
+Q
+q 0.82 0 0 0.82 382 585.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.82 0 0 0.82 416 585.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 g BT /F1 12 Tf 1 0 0 1 63 543.89 Tm (\(a\) P\(tree\) = __________       \(b\) P\(not tree\) = __________) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 516.89 Tm (\(c\) Add your two probabilities: __________________) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 471.89 Tm (2.) Tj ET
+q 0.82 0 0 0.82 178 435.89 cm 0 G .9 w 1 j
+0 16 m -4.11 5.66 l -15.22 4.94 l -6.66 -2.16 l -9.4 -12.94 l 0 -7 l 9.4 -12.94 l 6.66 -2.16 l 15.22 4.94 l 4.11 5.66 l h S
+Q
+q 0.82 0 0 0.82 212 435.89 cm 0 G .9 w 1 j
+0 16 m -4.11 5.66 l -15.22 4.94 l -6.66 -2.16 l -9.4 -12.94 l 0 -7 l 9.4 -12.94 l 6.66 -2.16 l 15.22 4.94 l 4.11 5.66 l h S
+Q
+q 0.82 0 0 0.82 246 435.89 cm 0 G .9 w 1 j
+-14 -14 28 21 re -16 7 32 5 re S -3 -14 m -3 12 l 3 -14 m 3 12 l S 0 12 m -20 25 -20 8 0 12 c 20 25 20 8 0 12 c S
+Q
+q 0.82 0 0 0.82 280 435.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.82 0 0 0.82 314 435.89 cm 0 G .9 w 1 j
+0 16 m -4.11 5.66 l -15.22 4.94 l -6.66 -2.16 l -9.4 -12.94 l 0 -7 l 9.4 -12.94 l 6.66 -2.16 l 15.22 4.94 l 4.11 5.66 l h S
+Q
+q 0.82 0 0 0.82 348 435.89 cm 0 G .9 w 1 j
+-14 -14 28 21 re -16 7 32 5 re S -3 -14 m -3 12 l 3 -14 m 3 12 l S 0 12 m -20 25 -20 8 0 12 c 20 25 20 8 0 12 c S
+Q
+q 0.82 0 0 0.82 382 435.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.82 0 0 0.82 416 435.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 g BT /F1 12 Tf 1 0 0 1 63 393.89 Tm (\(a\) P\(star\) = __________       \(b\) P\(not star\) = __________) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 366.89 Tm (\(c\) Add your two probabilities: __________________) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 321.89 Tm (3.) Tj ET
+q 0.82 0 0 0.82 144 285.89 cm 0 G .9 w 1 j
+-14 -14 28 21 re -16 7 32 5 re S -3 -14 m -3 12 l 3 -14 m 3 12 l S 0 12 m -20 25 -20 8 0 12 c 20 25 20 8 0 12 c S
+Q
+q 0.82 0 0 0.82 178 285.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.82 0 0 0.82 212 285.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.82 0 0 0.82 246 285.89 cm 0 G .9 w 1 j
+-14 -14 28 21 re -16 7 32 5 re S -3 -14 m -3 12 l 3 -14 m 3 12 l S 0 12 m -20 25 -20 8 0 12 c 20 25 20 8 0 12 c S
+Q
+q 0.82 0 0 0.82 280 285.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+q 0.82 0 0 0.82 314 285.89 cm 0 G .9 w 1 j
+0 16 m -4.11 5.66 l -15.22 4.94 l -6.66 -2.16 l -9.4 -12.94 l 0 -7 l 9.4 -12.94 l 6.66 -2.16 l 15.22 4.94 l 4.11 5.66 l h S
+Q
+q 0.82 0 0 0.82 348 285.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+q 0.82 0 0 0.82 382 285.89 cm 0 G .9 w 1 j
+0 16 m -4.11 5.66 l -15.22 4.94 l -6.66 -2.16 l -9.4 -12.94 l 0 -7 l 9.4 -12.94 l 6.66 -2.16 l 15.22 4.94 l 4.11 5.66 l h S
+Q
+q 0.82 0 0 0.82 416 285.89 cm 0 G .9 w 1 j
+-14 -14 28 21 re -16 7 32 5 re S -3 -14 m -3 12 l 3 -14 m 3 12 l S 0 12 m -20 25 -20 8 0 12 c 20 25 20 8 0 12 c S
+Q
+q 0.82 0 0 0.82 450 285.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 g BT /F1 12 Tf 1 0 0 1 63 243.89 Tm (\(a\) P\(gift\) = __________       \(b\) P\(not gift\) = __________) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 216.89 Tm (\(c\) Add your two probabilities: __________________) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 173.89 Tm (4.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 173.89 Tm (Cross out the wrong word.) Tj ET
+0 g BT /F1 11.5 Tf 1 0 0 1 63 149.89 Tm (The complement of an event means that it happens / does not happen.) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 117.89 Tm (5.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 117.89 Tm (Finish: P\(event\) + P\(not event\) = ________ .) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 78.89 Tm (6.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 78.89 Tm (Explain: Why is each individual card equally likely?) Tj ET
+0 G 0.65 w 63 54.89 m 533 54.89 l S
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 3762 >>
+stream
+0 g BT /F2 10 Tf 1 0 0 1 40 811.89 Tm (FIRST YEAR MATHEMATICS  /  CHRISTMAS PROBABILITY) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 478.98 811.89 Tm (V1  |  4 / 6) Tj ET
+0.75 G 0.6 w 40 801.89 m 555.28 801.89 l S
+0 g BT /F2 25 Tf 1 0 0 1 40 768.89 Tm (Christmas Venn diagrams) Tj ET
+0 g BT /F1 11 Tf 1 0 0 1 40 745.89 Tm (One pupil is chosen at random from each class.) Tj ET
+0 g BT /F2 9 Tf 1 0 0 1 40 716.89 Tm (WORD WALL) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 40 695.89 Tm (set   /   union \(or\)   /   intersection \(and\)   /   outside   /   neither) Tj ET
+0.75 G 0.6 w 40 683.89 m 555.28 683.89 l S
+0 g BT /F1 11 Tf 1 0 0 1 40 660.89 Tm (Name: ______________________________) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 442.58 660.89 Tm (SP.2\(b\)  |  Sets link) Tj ET
+0.75 G 0.6 w 40 35.89 m 555.28 35.89 l S
+0 g BT /F1 9 Tf 1 0 0 1 40 19.89 Tm (Christmas Probability  |  V1) Tj ET
+0 g BT /F1 9 Tf 1 0 0 1 526.75 19.89 Tm (4 / 6) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 40 631.89 Tm (A = likes candy canes     B = likes Christmas pudding) Tj ET
+0 G .8 w 126 461.89 344 156 re S
+0 g BT /F2 10 Tf 1 0 0 1 133 601.89 Tm (U) Tj ET
+0 g BT /F2 11 Tf 1 0 0 1 239.39 599.89 Tm (A) Tj ET
+0 g BT /F2 11 Tf 1 0 0 1 350.78 599.89 Tm (B) Tj ET
+0 G .8 w 320.46 538.33 m 320.46 569.35 295.32 594.49 264.3 594.49 c 233.29 594.49 208.14 569.35 208.14 538.33 c 208.14 507.31 233.29 482.17 264.3 482.17 c 295.32 482.17 320.46 507.31 320.46 538.33 c S
+0 G .8 w 387.86 538.33 m 387.86 569.35 362.71 594.49 331.7 594.49 c 300.68 594.49 275.54 569.35 275.54 538.33 c 275.54 507.31 300.68 482.17 331.7 482.17 c 362.71 482.17 387.86 507.31 387.86 538.33 c S
+0 g BT /F2 16 Tf 1 0 0 1 233.11 534.33 Tm (7) Tj ET
+0 g BT /F2 16 Tf 1 0 0 1 293.76 534.33 Tm (4) Tj ET
+0 g BT /F2 16 Tf 1 0 0 1 354.41 534.33 Tm (6) Tj ET
+0 g BT /F2 15 Tf 1 0 0 1 440 473.89 Tm (3) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 430.89 Tm (1.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 430.89 Tm (How many pupils are there altogether?) Tj ET
+0 G 0.65 w 63 410.89 m 163 410.89 l S
+0 g BT /F2 13 Tf 1 0 0 1 40 383.89 Tm (2.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 383.89 Tm (Find P\(A\) and P\(B\).) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 360.89 Tm (P\(A\) = __________      P\(B\) = __________) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 328.89 Tm (3.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 328.89 Tm (Find P\(A and B\), P\(A or B\) and P\(neither\).) Tj ET
+0 g BT /F1 11.5 Tf 1 0 0 1 63 304.89 Tm (Both = __________     Either or both = __________     Neither = __________) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 40 272.89 Tm (C = likes snowmen     D = likes reindeer) Tj ET
+0 G .8 w 126 141.89 344 120 re S
+0 g BT /F2 10 Tf 1 0 0 1 133 245.89 Tm (U) Tj ET
+0 g BT /F2 11 Tf 1 0 0 1 247.17 243.89 Tm (C) Tj ET
+0 g BT /F2 11 Tf 1 0 0 1 343.01 243.89 Tm (D) Tj ET
+0 G .8 w 315.28 200.69 m 315.28 224.55 295.94 243.89 272.08 243.89 c 248.22 243.89 228.88 224.55 228.88 200.69 c 228.88 176.83 248.22 157.49 272.08 157.49 c 295.94 157.49 315.28 176.83 315.28 200.69 c S
+0 G .8 w 367.12 200.69 m 367.12 224.55 347.78 243.89 323.92 243.89 c 300.06 243.89 280.72 224.55 280.72 200.69 c 280.72 176.83 300.06 157.49 323.92 157.49 c 347.78 157.49 367.12 176.83 367.12 200.69 c S
+0 g BT /F2 16 Tf 1 0 0 1 247.1 196.69 Tm (5) Tj ET
+0 g BT /F2 16 Tf 1 0 0 1 293.76 196.69 Tm (3) Tj ET
+0 g BT /F2 16 Tf 1 0 0 1 340.42 196.69 Tm (4) Tj ET
+0 g BT /F2 15 Tf 1 0 0 1 440 153.89 Tm (2) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 116.89 Tm (4.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 116.89 Tm (P\(C and D\) = _______     P\(C or D\) = _______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 88.89 Tm (5.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 88.89 Tm (P\(not C\) = _______     P\(neither C nor D\) = _______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 60.89 Tm (6.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 60.89 Tm (Cross out:  intersection means AND / OR.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 6011 >>
+stream
+0 g BT /F2 10 Tf 1 0 0 1 40 811.89 Tm (FIRST YEAR MATHEMATICS  /  CHRISTMAS PROBABILITY) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 478.98 811.89 Tm (V1  |  5 / 6) Tj ET
+0.75 G 0.6 w 40 801.89 m 555.28 801.89 l S
+0 g BT /F2 25 Tf 1 0 0 1 40 768.89 Tm (What if we already know?) Tj ET
+0 g BT /F1 11 Tf 1 0 0 1 40 745.89 Tm (When you are given information, count only the outcomes still possible.) Tj ET
+0 g BT /F2 9 Tf 1 0 0 1 40 716.89 Tm (WORD WALL) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 40 695.89 Tm (given that   /   condition   /   restricted   /   total   /   conditional probability) Tj ET
+0.75 G 0.6 w 40 683.89 m 555.28 683.89 l S
+0 g BT /F1 11 Tf 1 0 0 1 40 660.89 Tm (Name: ______________________________) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 442.28 660.89 Tm (Extension  |  SP.2\(b\)) Tj ET
+0.75 G 0.6 w 40 35.89 m 555.28 35.89 l S
+0 g BT /F1 9 Tf 1 0 0 1 40 19.89 Tm (Christmas Probability  |  V1) Tj ET
+0 g BT /F1 9 Tf 1 0 0 1 526.75 19.89 Tm (5 / 6) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 40 631.89 Tm (Each Christmas gift card has a picture and a border.) Tj ET
+0 G .8 w 65 567.89 46 46 re S
+q 0.68 0 0 0.68 88 590.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 G .8 w 148 567.89 46 46 re S
+q 0.68 0 0 0.68 171 590.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 G .8 w 278 590.89 m 278 604.14 267.25 614.89 254 614.89 c 240.75 614.89 230 604.14 230 590.89 c 230 577.64 240.75 566.89 254 566.89 c 267.25 566.89 278 577.64 278 590.89 c S
+q 0.68 0 0 0.68 254 590.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 G .8 w 361 590.89 m 361 604.14 350.25 614.89 337 614.89 c 323.75 614.89 313 604.14 313 590.89 c 313 577.64 323.75 566.89 337 566.89 c 350.25 566.89 361 577.64 361 590.89 c S
+q 0.68 0 0 0.68 337 590.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 G .8 w 397 567.89 46 46 re S
+q 0.68 0 0 0.68 420 590.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 G .8 w 527 590.89 m 527 604.14 516.25 614.89 503 614.89 c 489.75 614.89 479 604.14 479 590.89 c 479 577.64 489.75 566.89 503 566.89 c 516.25 566.89 527 577.64 527 590.89 c S
+q 0.68 0 0 0.68 503 590.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 G .8 w 65 498.89 46 46 re S
+q 0.68 0 0 0.68 88 521.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 G .8 w 148 498.89 46 46 re S
+q 0.68 0 0 0.68 171 521.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 G .8 w 278 521.89 m 278 535.14 267.25 545.89 254 545.89 c 240.75 545.89 230 535.14 230 521.89 c 230 508.64 240.75 497.89 254 497.89 c 267.25 497.89 278 508.64 278 521.89 c S
+q 0.68 0 0 0.68 254 521.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 G .8 w 361 521.89 m 361 535.14 350.25 545.89 337 545.89 c 323.75 545.89 313 535.14 313 521.89 c 313 508.64 323.75 497.89 337 497.89 c 350.25 497.89 361 508.64 361 521.89 c S
+q 0.68 0 0 0.68 337 521.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 G .8 w 397 498.89 46 46 re S
+q 0.68 0 0 0.68 420 521.89 cm 0 G .9 w 1 j
+0 14 m -8 3 l -4 3 l -12 -7 l -6 -7 l -15 -15 l 15 -15 l 6 -7 l 12 -7 l 4 3 l 8 3 l h S -3 -19 6 4 re S
+Q
+0 G .8 w 527 521.89 m 527 535.14 516.25 545.89 503 545.89 c 489.75 545.89 479 535.14 479 521.89 c 479 508.64 489.75 497.89 503 497.89 c 516.25 497.89 527 508.64 527 521.89 c S
+q 0.68 0 0 0.68 503 521.89 cm 0 G .9 w 1 j
+-8 -18 m -8 6 l -8 21 17 21 17 6 c 17 1 l 10 1 l 10 6 l 10 12 -1 12 -1 6 c -1 -18 l h S -8 -12 m -1 -7 l -8 -4 m -1 1 l -7 8 m 0 11 l 6 16 m 8 10 l 12 13 m 16 8 l S
+Q
+0 g BT /F2 13 Tf 1 0 0 1 40 468.89 Tm (1.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 468.89 Tm (How many cards? ______    How many square borders? ______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 426.89 Tm (2.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 426.89 Tm (Find P\(tree\), using all the cards.) Tj ET
+0 g BT /F1 13 Tf 1 0 0 1 63 400.89 Tm (P\(tree\) = ______ / ______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 362.89 Tm (3.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 362.89 Tm (Now use ONLY cards with a square border.) Tj ET
+0 g BT /F1 13 Tf 1 0 0 1 63 335.89 Tm (Given a square border, P\(tree\) = ______ / ______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 297.89 Tm (4.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 297.89 Tm (Now use ONLY cards with a circular border.) Tj ET
+0 g BT /F1 13 Tf 1 0 0 1 63 270.89 Tm (Given a circular border, P\(candy cane\) = ______ / ______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 232.89 Tm (5.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 232.89 Tm (Use ONLY cards showing trees.) Tj ET
+0 g BT /F1 13 Tf 1 0 0 1 63 205.89 Tm (Given a tree, P\(square border\) = ______ / ______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 167.89 Tm (6.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 167.89 Tm (Finish the sentence and cross out the wrong word.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 139.89 Tm ("Given that" tells me to count only the __________________________ .) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 107.89 Tm (The denominator stays the same / may change.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 68.89 Tm (Why? _______________________________________________________) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 4599 >>
+stream
+0 g BT /F2 10 Tf 1 0 0 1 40 811.89 Tm (FIRST YEAR MATHEMATICS  /  CHRISTMAS PROBABILITY) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 478.98 811.89 Tm (V1  |  6 / 6) Tj ET
+0.75 G 0.6 w 40 801.89 m 555.28 801.89 l S
+0 g BT /F2 25 Tf 1 0 0 1 40 768.89 Tm (Design your own experiment) Tj ET
+0 g BT /F1 11 Tf 1 0 0 1 40 745.89 Tm (Draw Xs and Os. A counter is picked at random; all are equally likely.) Tj ET
+0 g BT /F2 9 Tf 1 0 0 1 40 716.89 Tm (WORD WALL) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 40 695.89 Tm (collection   /   counter   /   trial   /   relative frequency   /   estimate) Tj ET
+0.75 G 0.6 w 40 683.89 m 555.28 683.89 l S
+0 g BT /F1 11 Tf 1 0 0 1 40 660.89 Tm (Name: ______________________________) Tj ET
+0 g BT /F1 10 Tf 1 0 0 1 494.88 660.89 Tm (SP.2\(b\), \(c\)) Tj ET
+0.75 G 0.6 w 40 35.89 m 555.28 35.89 l S
+0 g BT /F1 9 Tf 1 0 0 1 40 19.89 Tm (Christmas Probability  |  V1) Tj ET
+0 g BT /F1 9 Tf 1 0 0 1 526.75 19.89 Tm (6 / 6) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 624.89 Tm (1.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 624.89 Tm (Complete the collection.  P\(X\) = 2/7     P\(O\) = 5/7) Tj ET
+q 0.82 0 0 0.82 80 584.89 cm 0 G .9 w 1 j
+1.7 w -10 -10 m 10 10 l -10 10 m 10 -10 l S
+Q
+0.75 G 0.7 w 64 562.89 m 96 562.89 l S
+q 0.82 0 0 0.82 137 584.89 cm 0 G .9 w 1 j
+1.7 w -10 -10 m 10 10 l -10 10 m 10 -10 l S
+Q
+0.75 G 0.7 w 121 562.89 m 153 562.89 l S
+q 0.82 0 0 0.82 194 584.89 cm 0 G .9 w 1 j
+1.7 w 10 0 m 10 5.52 5.52 10 0 10 c -5.52 10 -10 5.52 -10 0 c -10 -5.52 -5.52 -10 0 -10 c 5.52 -10 10 -5.52 10 0 c S
+Q
+0.75 G 0.7 w 178 562.89 m 210 562.89 l S
+0.75 G 0.7 w 235 562.89 m 267 562.89 l S
+0.75 G 0.7 w 292 562.89 m 324 562.89 l S
+0.75 G 0.7 w 349 562.89 m 381 562.89 l S
+0.75 G 0.7 w 406 562.89 m 438 562.89 l S
+0 g BT /F1 11 Tf 1 0 0 1 63 540.89 Tm (Check: total = ______     P\(X\) + P\(O\) = ______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 519.89 Tm (2.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 519.89 Tm (Complete the collection.  P\(X\) = 3/8     P\(O\) = 5/8) Tj ET
+q 0.82 0 0 0.82 80 479.89 cm 0 G .9 w 1 j
+1.7 w -10 -10 m 10 10 l -10 10 m 10 -10 l S
+Q
+0.75 G 0.7 w 64 457.89 m 96 457.89 l S
+q 0.82 0 0 0.82 137 479.89 cm 0 G .9 w 1 j
+1.7 w 10 0 m 10 5.52 5.52 10 0 10 c -5.52 10 -10 5.52 -10 0 c -10 -5.52 -5.52 -10 0 -10 c 5.52 -10 10 -5.52 10 0 c S
+Q
+0.75 G 0.7 w 121 457.89 m 153 457.89 l S
+0.75 G 0.7 w 178 457.89 m 210 457.89 l S
+0.75 G 0.7 w 235 457.89 m 267 457.89 l S
+0.75 G 0.7 w 292 457.89 m 324 457.89 l S
+0.75 G 0.7 w 349 457.89 m 381 457.89 l S
+0.75 G 0.7 w 406 457.89 m 438 457.89 l S
+0.75 G 0.7 w 463 457.89 m 495 457.89 l S
+0 g BT /F1 11 Tf 1 0 0 1 63 435.89 Tm (Check: total = ______     P\(X\) + P\(O\) = ______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 414.89 Tm (3.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 414.89 Tm (Complete the collection.  P\(X\) = 1/6     P\(O\) = 5/6) Tj ET
+q 0.82 0 0 0.82 80 374.89 cm 0 G .9 w 1 j
+1.7 w 10 0 m 10 5.52 5.52 10 0 10 c -5.52 10 -10 5.52 -10 0 c -10 -5.52 -5.52 -10 0 -10 c 5.52 -10 10 -5.52 10 0 c S
+Q
+0.75 G 0.7 w 64 352.89 m 96 352.89 l S
+0.75 G 0.7 w 121 352.89 m 153 352.89 l S
+0.75 G 0.7 w 178 352.89 m 210 352.89 l S
+0.75 G 0.7 w 235 352.89 m 267 352.89 l S
+0.75 G 0.7 w 292 352.89 m 324 352.89 l S
+0.75 G 0.7 w 349 352.89 m 381 352.89 l S
+0 g BT /F1 11 Tf 1 0 0 1 63 330.89 Tm (Check: total = ______     P\(X\) + P\(O\) = ______) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 305.89 Tm (4.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 305.89 Tm (Create your own collection of 10 counters.) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 279.89 Tm (Make P\(X\) = 30% and P\(O\) = 70%. Draw the counters.) Tj ET
+0.75 G 0.7 w 65 232.89 m 93 232.89 l S
+0.75 G 0.7 w 114 232.89 m 142 232.89 l S
+0.75 G 0.7 w 163 232.89 m 191 232.89 l S
+0.75 G 0.7 w 212 232.89 m 240 232.89 l S
+0.75 G 0.7 w 261 232.89 m 289 232.89 l S
+0.75 G 0.7 w 310 232.89 m 338 232.89 l S
+0.75 G 0.7 w 359 232.89 m 387 232.89 l S
+0.75 G 0.7 w 408 232.89 m 436 232.89 l S
+0.75 G 0.7 w 457 232.89 m 485 232.89 l S
+0.75 G 0.7 w 506 232.89 m 534 232.89 l S
+0 g BT /F2 13 Tf 1 0 0 1 40 200.89 Tm (5.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 200.89 Tm (Try it!) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 177.89 Tm (Make the seven counters in Question 1. Mix them. Pick one without looking,) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 161.89 Tm (record it, and put it back. Repeat 20 times.) Tj ET
+0 g BT /F1 11.5 Tf 1 0 0 1 63 133.89 Tm (X tally: ___________________     O tally: ___________________) Tj ET
+0 g BT /F1 12 Tf 1 0 0 1 63 106.89 Tm (Relative frequency of X = ______ / 20) Tj ET
+0 g BT /F2 13 Tf 1 0 0 1 40 76.89 Tm (6.) Tj ET
+0 g BT /F2 12 Tf 1 0 0 1 63 76.89 Tm (Finish: More trials generally give a better __________ of probability.) Tj ET
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000017 00000 n 
+0000000066 00000 n 
+0000000156 00000 n 
+0000000226 00000 n 
+0000000301 00000 n 
+0000000444 00000 n 
+0000008395 00000 n 
+0000008538 00000 n 
+0000012388 00000 n 
+0000012532 00000 n 
+0000019199 00000 n 
+0000019344 00000 n 
+0000023158 00000 n 
+0000023303 00000 n 
+0000029366 00000 n 
+0000029511 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R >>
+startxref
+34162
+%%EOF
