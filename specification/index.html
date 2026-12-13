@@ -2,19 +2,19 @@
 <html lang="en-IE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Junior Cycle Mathematics learning outcomes, organised by strand."><title>Junior Cycle Mathematics · Learning Outcomes</title><link rel="icon" type="image/svg+xml" href="https://ronandownes.github.io/well-connected-mark.svg"><style>
     :root {
       color-scheme: light;
-      --ink: #171a18;
-      --muted: #46564c;
-      --green: #00633d;
-      --line: #cbd6cf;
+      --ink: #202020;
+      --muted: #202020;
+      --link: #424242;
+      --line: #dddddd;
       --serif: "Latin Modern Roman", "STIX Two Text", Georgia, "Times New Roman", serif;
       --sans: "Segoe UI", system-ui, sans-serif;
     }
     * { box-sizing: border-box; }
     html { background: white; }
     body { margin: 0; color: var(--ink); font: 1.14rem/1.53 var(--serif); }
-    a { color: var(--green); text-underline-offset: .17em; }
+    a { color: var(--link); text-underline-offset: .17em; }
     a:hover { text-decoration-thickness: .14em; }
-    :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+    :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
     [hidden] { display: none !important; }
     .wrap { width: min(72rem, calc(100% - 2 * clamp(1.05rem, 5vw, 3.5rem))); margin-inline: auto; }
     .skip { position: absolute; top: .4rem; left: .4rem; padding: .5rem; background: white; z-index: 4; }
@@ -34,31 +34,31 @@
     .index-tree { margin-top: .2rem; padding: 0 .35rem .45rem .2rem; max-height: calc(100vh - 5.55rem); max-height: calc(100dvh - 5.55rem); overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; }
     .index-group > .index-list { margin: .05rem 0 .45rem .47rem; border-left: 1px solid var(--line); padding-left: .55rem; }
     .index-branch { position: relative; }
-    .index-link { display: block; padding: .38rem .25rem; color: var(--green); text-decoration: none; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.38; border-radius: .16rem; }
+    .index-link { display: block; padding: .38rem .25rem; color: var(--link); text-decoration: none; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.38; border-radius: .16rem; }
     .branch-link { margin-right: var(--toggle-size); min-height: var(--toggle-size); align-content: center; }
     .index-numbered { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-content: center; align-items: baseline; column-gap: .47rem; }
     .index-tree > li > .branch-link { font-size: 1rem; }
     .index-link .code, .nav-number { color: var(--muted); font: inherit; font-size: .84em; font-variant-numeric: tabular-nums; }
     .index-link:hover, .index-link:focus-visible { text-decoration: underline; }
-    .index-link[aria-current="location"] { color: #174e34; background: #e7f2eb; font-weight: 650; }
+    .index-link[aria-current="location"] { color: #202020; background: #eeeeee; font-weight: 650; }
     .index-group > summary { position: absolute; inset: 0 0 auto auto; width: var(--toggle-size); height: var(--toggle-size); display: grid; place-items: center; border-radius: .2rem; }
-    .index-group > summary:hover, .index-group > summary:focus-visible { background: #eff5f0; }
-    #strand-menu > summary:hover, #strand-menu > summary:focus-visible { background: #eff5f0; }
+    .index-group > summary:hover, .index-group > summary:focus-visible { background: #eeeeee; }
+    #strand-menu > summary:hover, #strand-menu > summary:focus-visible { background: #eeeeee; }
     .index-tree :focus-visible { outline-offset: -2px; }
     .index-link .source-equation { max-width: 100%; }
     .index-link .source-equation svg { vertical-align: middle; }
     main li[id], main .item-tail[id], main h4[id], main details.common { scroll-margin-top: 1.2rem; }
     @media screen {
-      main li:target, main h4:target, main .item-tail:target { background: #edf5ef; outline: 2px solid #b4cdbd; outline-offset: .15rem; }
+      main li:target, main h4:target, main .item-tail:target { background: #eeeeee; outline: 2px solid #dddddd; outline-offset: .15rem; }
     }
     main { min-width: 0; }
     .strand { padding: 2rem 0 1.65rem; scroll-margin-top: 1rem; }
     .strand + .strand { border-top: 1px solid var(--ink); }
-    .strand-label { display: block; margin-bottom: .42rem; color: var(--green); font: 650 .84rem/1.4 var(--sans); }
+    .strand-label { display: block; margin-bottom: .42rem; color: var(--link); font: 650 .84rem/1.4 var(--sans); }
     h2 { font-size: clamp(1.68rem, 4vw, 2.55rem); letter-spacing: -.021em; }
     .topic { margin-top: 1.35rem; padding-top: 1.06rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
     .topic h3 { display: flex; align-items: baseline; gap: .63em; font-size: clamp(1.25rem, 2.35vw, 1.55rem); }
-    .code { flex: none; color: var(--green); font: 625 .76em/1.3 var(--sans); }
+    .code { flex: none; color: var(--link); font: 625 .76em/1.3 var(--sans); }
     .topic ul { max-width: 69ch; margin: .64rem 0 0; padding-left: 1.35rem; }
     .topic li { padding-left: .1rem; }
     .topic li + li { margin-top: .38rem; }
@@ -69,7 +69,7 @@
     .credit { border-top: 1px solid var(--line); margin-bottom: 1.7rem; }
     .credit p { margin: .9rem 2rem .9rem 0; max-width: 86ch; font: .84rem/1.55 var(--sans); color: var(--muted); }
     .anchor { display: block; height: 0; scroll-margin-top: 1rem; }
-    #view { position: fixed; right: max(.45rem, env(safe-area-inset-right)); bottom: max(.45rem, env(safe-area-inset-bottom)); width: 44px; height: 44px; padding: .77rem; color: var(--green); background: white; border: 1px solid var(--line); border-radius: .3rem; cursor: pointer; z-index: 1; }
+    #view { position: fixed; right: max(.45rem, env(safe-area-inset-right)); bottom: max(.45rem, env(safe-area-inset-bottom)); width: 44px; height: 44px; padding: .77rem; color: var(--link); background: white; border: 1px solid var(--line); border-radius: .3rem; cursor: pointer; z-index: 1; }
     #view svg { display: block; width: 100%; height: 100%; }
     #view[aria-pressed=true] .expand, #view[aria-pressed=false] .shrink { display: none; }
     body.focus .wrap { width: min(82rem, calc(100% - 2rem)); }
@@ -114,7 +114,7 @@
 
     .column-heading { margin: 1.08rem 0 0; font-size: 1em; }
     .common { margin-top: .9rem; }
-    .common summary { cursor: pointer; color: var(--green); width: fit-content; }
+    .common summary { cursor: pointer; color: var(--link); width: fit-content; }
     .common > ul { margin-top: .5em; }
     .common li + li { margin-top: .3em; }
     .topic .outcome-list > li::marker { content: "–  "; font-size: 1em; }
@@ -133,7 +133,7 @@
       .source-equation, .source-note { break-inside: avoid; }
     }
   
-.identity a{display:inline-flex;align-items:center;gap:.45em;font:650 .83em/1.3 var(--sans)}.book{margin:1rem 0 0;font: .9rem/1.4 var(--sans)}.outhead,.item{display:grid;grid-template-columns:3.3rem minmax(0,1fr);gap:.5rem}.outhead p,.item p{margin:0}.outhead strong,.letter{font:650 .85rem/1.6 var(--sans);color:var(--green)}.item{margin:.5rem 0 .45rem .8rem}.item.level2{margin-left:2rem}.topic h3.scigroup{margin:1.55rem 0 .78rem}.sciline{margin:.72rem 0}.lead,.back{display:block;color:var(--muted);font: .85rem/1.4 var(--sans)}.back{margin-top:1.4rem}.topic:target{outline:2px solid #b4cdbd;outline-offset:.25rem}
+.identity a{display:inline-flex;align-items:center;gap:.45em;font:650 .83em/1.3 var(--sans)}.book{margin:1rem 0 0;font: .9rem/1.4 var(--sans)}.outhead,.item{display:grid;grid-template-columns:3.3rem minmax(0,1fr);gap:.5rem}.outhead p,.item p{margin:0}.outhead strong,.letter{font:650 .85rem/1.6 var(--sans);color:var(--link)}.item{margin:.5rem 0 .45rem .8rem}.item.level2{margin-left:2rem}.topic h3.scigroup{margin:1.55rem 0 .78rem}.sciline{margin:.72rem 0}.lead,.back{display:block;color:var(--muted);font: .85rem/1.4 var(--sans)}.back{margin-top:1.4rem}.topic:target{outline:2px solid #dddddd;outline-offset:.25rem}
 </style></head>
 <body><a class="skip" href="#outcomes">Skip to learning outcomes</a><header id="contents" class="masthead wrap"><p class="identity"><a href="https://ronandownes.github.io/"><img class="brand-mark" alt="" src="https://ronandownes.github.io/well-connected-mark.svg">Home</a><span>Junior Cycle Mathematics</span></p><h1>Learning Outcomes</h1><p class="book"><a href="../">First Steps in Maths</a></p></header>
 <div class="spread wrap"><nav class="strand-index" aria-label="Learning outcomes by strand"><details id="strand-menu" open><summary aria-label="Contents" title="Contents"><svg class="menu-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary><ol class="index-tree"><li><a class="index-link" href="#unifying-strand">Unifying strand</a></li><li><a class="index-link" href="#number-strand">Number strand</a></li><li><a class="index-link" href="#geometry-and-trigonometry-strand">Geometry and trigonometry strand</a></li><li><a class="index-link" href="#algebra-and-functions-strand">Algebra and functions strand</a></li><li><a class="index-link" href="#statistics-and-probability-strand">Statistics and probability strand</a></li></ol></details></nav><main id="outcomes"><section class="strand" id="unifying-strand"><span class="strand-label">Strand 1</span><h2>Unifying strand</h2><p class="lead">Students should be able to:</p><article id="U.1" class="topic"><div class="outhead"><strong>U.1</strong><div><p>Building blocks. Recall and demonstrate understanding of the
